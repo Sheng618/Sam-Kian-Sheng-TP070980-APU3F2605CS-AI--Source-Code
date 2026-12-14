@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "title": "Normal workflow",
+      "description": "Complete synthetic readings, low advisory priority, released lab, and local mock eligibility check.",
+      "file": "/cases/normal.json"
+    },
+    {
+      "id": "urgent",
+      "title": "Urgent review and handover",
+      "description": "Critical advisory, explicit staff priority review, confirmed appointment, and reviewed administrative handover.",
+      "file": "/cases/urgent.json"
+    },
+    {
+      "id": "missing-data",
+      "title": "Missing observations",
+      "description": "Missing oxygen saturation withholds urgency prediction and leaves a recorded staff-review request.",
+      "file": "/cases/missing-data.json"
+    },
+    {
+      "id": "service-failure",
+      "title": "Pharmacy service failure",
+      "description": "A local mock returns HTTP 503 twice; the failed lookup stays visible without an availability claim.",
+      "file": "/cases/service-failure.json"
+    }
+  ]
+}

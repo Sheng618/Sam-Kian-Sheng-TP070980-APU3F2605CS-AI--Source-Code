@@ -1,0 +1,50 @@
+{
+  "model_version": "forecast_spline_validation_v6:f0_spline_lr",
+  "development": {
+    "assigned_patients": 2560,
+    "eligible_windows": 61034,
+    "forecastable_first_events": 699,
+    "feature_count": 24,
+    "patient_separated_folds": 3,
+    "model": "F0 spline logistic regression (C = 0.1)",
+    "endpoint": "First high or critical reference state within 30 minutes"
+  },
+  "threshold_policy": {
+    "threshold": 0.445,
+    "selection_data": "Pooled out-of-fold synthetic development predictions",
+    "objective": "Maximize detections at least 15 minutes early subject to the false-warning cap",
+    "cap_per_100_eligible_patient_hours": 5,
+    "detected_at_least_15_minutes_early": 171,
+    "false_warnings_per_100_eligible_patient_hours": 4.306,
+    "frozen_before_validation": true
+  },
+  "comparisons": [
+    {
+      "id": "v6_matched_lr",
+      "title": "V6 · Matched research LR",
+      "description": "Both models were fitted on the same development cohort. On 4,000 new synthetic patients, Spline V6 missed three prespecified criteria, including gain and early detection.",
+      "forecastable_events": 1068,
+      "arms": [
+        { "model": "Matched LR", "threshold": 0.405, "detected": 448, "early": 259, "median_lead_minutes": 15, "false_warnings_per_100_eligible_patient_hours": 4.161, "warning_episodes": 782 },
+        { "model": "Spline V6", "threshold": 0.445, "detected": 453, "early": 230, "median_lead_minutes": 15, "false_warnings_per_100_eligible_patient_hours": 3.962, "warning_episodes": 771 }
+      ],
+      "source": "docs/forecast_spline_validation_v6_status.md"
+    },
+    {
+      "id": "v7_original_lr",
+      "title": "V7 · Original app LR",
+      "description": "The frozen models kept their own thresholds. On a separate 4,000-patient synthetic cohort, Spline V6 passed all nine benchmark criteria, with more warning episodes.",
+      "forecastable_events": 1091,
+      "arms": [
+        { "model": "Legacy LR", "threshold": 0.5, "detected": 254, "early": 139, "median_lead_minutes": 15, "false_warnings_per_100_eligible_patient_hours": 1.941, "warning_episodes": 410 },
+        { "model": "Spline V6", "threshold": 0.445, "detected": 480, "early": 261, "median_lead_minutes": 15, "false_warnings_per_100_eligible_patient_hours": 4.119, "warning_episodes": 811 }
+      ],
+      "source": "docs/forecast_runtime_comparison_status.md"
+    }
+  ],
+  "provenance": {
+    "protocol": "docs/forecast_spline_validation_v6_protocol.md",
+    "preparation_freeze": "outputs/model_training/forecast_spline_v6/freeze.json",
+    "model_freeze": "outputs/model_training/forecast_spline_v6/model_freeze.json"
+  }
+}

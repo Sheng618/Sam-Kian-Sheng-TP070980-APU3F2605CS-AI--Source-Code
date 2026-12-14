@@ -1,0 +1,36 @@
+{
+  "bootstrap_replicates": 100,
+  "cooldown_minutes": 30,
+  "cv_folds": 3,
+  "dataset_version": "forecast_v1",
+  "experiment_id": "forecast_v1_development",
+  "models": {
+    "decision_tree": {
+      "max_depth": 6,
+      "min_samples_leaf": 20
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "max_iter": 3000
+    },
+    "random_forest": {
+      "max_depth": 10,
+      "min_samples_leaf": 8,
+      "n_estimators": 150,
+      "n_jobs": 2
+    },
+    "xgboost": {
+      "colsample_bytree": 1.0,
+      "eval_metric": "logloss",
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 150,
+      "n_jobs": 2,
+      "subsample": 1.0
+    }
+  },
+  "prediction_cadence_minutes": 5,
+  "random_state": 20260919,
+  "selection": "mean_fold_average_precision_then_brier_then_name",
+  "threshold": 0.5
+}

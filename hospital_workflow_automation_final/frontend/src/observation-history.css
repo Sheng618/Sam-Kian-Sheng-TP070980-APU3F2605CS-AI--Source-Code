@@ -1,0 +1,118 @@
+.history-urgency-filter {
+  max-width: 260px;
+}
+
+.history-reports {
+  display: grid;
+  gap: 8px;
+}
+
+.history-report {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-width: 0;
+}
+
+.history-report > summary {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 6px;
+}
+
+.history-report > summary::-webkit-details-marker {
+  display: none;
+}
+
+.history-report > summary::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border: solid var(--green);
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+
+.history-report[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.history-report[open] > summary,
+.history-report > summary:hover {
+  background: #eff5f0;
+}
+
+.history-report summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.history-report-identity,
+.history-report-result {
+  display: grid;
+  gap: 3px;
+  overflow-wrap: anywhere;
+}
+
+.history-report-identity > span,
+.history-report-result > span {
+  font-size: 0.875em;
+}
+
+.history-report-body {
+  padding: 12px 14px 3px;
+  overflow-wrap: anywhere;
+}
+
+.history-reference {
+  margin-top: 0;
+}
+
+.history-readings {
+  display: grid;
+  gap: 0 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+}
+
+.history-readings > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.history-readings dd {
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.history-report-warning {
+  color: #8b493a;
+  font-weight: 600;
+}
+
+@media (max-width: 620px) {
+  .history-report > summary {
+    grid-template-columns: auto minmax(0, 1fr);
+    row-gap: 6px;
+  }
+
+  .history-report-result {
+    grid-column: 2;
+  }
+
+  .history-readings {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dataset_version": "forecast_v1",
+  "development_patients": 609,
+  "development_population_summary": {
+    "class_counts": {
+      "0": 14729,
+      "1": 873
+    },
+    "family_counts": {
+      "fluctuating": 127,
+      "recovering": 88,
+      "stable": 166,
+      "sudden": 93,
+      "worsening": 166
+    },
+    "patients": 640,
+    "positive_episodes": 161,
+    "windows": 15602
+  },
+  "development_rows": 15602,
+  "development_sha256": "d70394b7d8c95323d9d5614a7e8ad98c2aba882b0b9b50232438f13d8561312a",
+  "manifest_sha256": "3bd92380f5bcd9b8b0a8c7be02370bdce49289640dc271860f5c8524751fca55",
+  "reserved_test_opened": false,
+  "source_hashes": {
+    "core/forecast_features.py": "0e65d172379d790feef612ccabcbef6ae205967dbc5497c902569503cab38274",
+    "core/forecast_pipeline.py": "89333b5e31857564d6efe45ee5012cccee5f7e9c6241a973354526b75a11f442",
+    "core/urgency_reference.py": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4"
+  }
+}

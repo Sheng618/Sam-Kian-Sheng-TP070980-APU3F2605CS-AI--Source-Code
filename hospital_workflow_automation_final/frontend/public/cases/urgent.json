@@ -1,0 +1,2079 @@
+{
+  "encounter": {
+    "encounter_id": "ENC-PLAYBACK-URGENT",
+    "patient_id": "SYN-PLAYBACK-URGENT",
+    "status": "open",
+    "started_at": "2026-10-14T12:56:32.182903+00:00",
+    "display_name": "Synthetic Urgent review and handover",
+    "patient_status": "active"
+  },
+  "encounter_evidence_scope": "current_saved_record",
+  "steps": [
+    {
+      "id": "workflow_events:45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "occurred_at": "2026-10-14T12:56:32.182806+00:00",
+      "title": "patient.registered",
+      "actor": "playback-staff",
+      "department": "registration",
+      "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 7,
+        "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "patient.registered",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.182806+00:00",
+        "received_at": "2026-10-14T12:56:32.182806+00:00",
+        "correlation_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+        "causation_id": null,
+        "payload": {
+          "display_name": "Synthetic Urgent review and handover"
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "agent_actions:022d4670-9414-4f38-a5ec-c0f1b4d319b3",
+      "occurred_at": "2026-10-14T12:56:32.191990+00:00",
+      "title": "registration_recorded",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "022d4670-9414-4f38-a5ec-c0f1b4d319b3",
+        "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+        "agent": "coordinator",
+        "action": "registration_recorded",
+        "reason": "Synthetic patient accepted into the demonstration workflow",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.191990+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:45e42ff7-b459-47c8-9a7f-6fec21324d5f:completed",
+      "occurred_at": "2026-10-14T12:56:32.192059+00:00",
+      "title": "patient.registered processed",
+      "actor": "worker",
+      "department": "registration",
+      "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 7,
+        "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "patient.registered",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.182806+00:00",
+        "received_at": "2026-10-14T12:56:32.182806+00:00",
+        "correlation_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+        "causation_id": null,
+        "payload": {
+          "display_name": "Synthetic Urgent review and handover"
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.192059+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "occurred_at": "2026-10-14T12:56:32.199954+00:00",
+      "title": "observations.submitted",
+      "actor": "playback-staff",
+      "department": "observations",
+      "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 8,
+        "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "observations.submitted",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.199954+00:00",
+        "received_at": "2026-10-14T12:56:32.199954+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": null,
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 30,
+            "spo2_pct": 90,
+            "systolic_bp_mmhg": 80,
+            "heart_rate_bpm": 140,
+            "temperature_c": 39.1,
+            "consciousness": "new_confusion",
+            "supplemental_oxygen": true,
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.197819+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              }
+            }
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "workflow_events:4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "occurred_at": "2026-10-14T12:56:32.209364+00:00",
+      "title": "vitals.assessed",
+      "actor": "vitals_monitoring",
+      "department": "observations",
+      "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 9,
+        "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "vitals.assessed",
+        "source_agent": "vitals_monitoring",
+        "occurred_at": "2026-10-14T12:56:32.209364+00:00",
+        "received_at": "2026-10-14T12:56:32.209364+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 30,
+            "spo2_pct": 90,
+            "systolic_bp_mmhg": 80,
+            "heart_rate_bpm": 140,
+            "temperature_c": 39.1,
+            "consciousness": "new_confusion",
+            "supplemental_oxygen": true,
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.209256+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              }
+            }
+          },
+          "reference": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "reference_total": 19,
+            "component_scores": {
+              "respiratory_rate_bpm": 3,
+              "spo2_pct": 3,
+              "systolic_bp_mmhg": 3,
+              "heart_rate_bpm": 3,
+              "temperature_c": 2,
+              "consciousness": 3,
+              "supplemental_oxygen": 2
+            },
+            "observed_score_subtotal": 19,
+            "score_completeness": "complete",
+            "observed_trigger": "aggregate_at_least_7",
+            "staff_review_required": true,
+            "missing_fields": [],
+            "issues": [],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "agent_actions:3f84a64d-ac99-4ea4-92fa-7fa04933897d",
+      "occurred_at": "2026-10-14T12:56:32.211195+00:00",
+      "title": "vitals_assessed",
+      "actor": "vitals_monitoring",
+      "department": "observations",
+      "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "3f84a64d-ac99-4ea4-92fa-7fa04933897d",
+        "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "agent": "vitals_monitoring",
+        "action": "vitals_assessed",
+        "reason": "Validated synthetic readings at worker processing time",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.211195+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:aedae73d-7db6-4cbe-b348-9ce1a600334d:completed",
+      "occurred_at": "2026-10-14T12:56:32.211283+00:00",
+      "title": "observations.submitted processed",
+      "actor": "worker",
+      "department": "observations",
+      "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 8,
+        "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "observations.submitted",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.199954+00:00",
+        "received_at": "2026-10-14T12:56:32.199954+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": null,
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 30,
+            "spo2_pct": 90,
+            "systolic_bp_mmhg": 80,
+            "heart_rate_bpm": 140,
+            "temperature_c": 39.1,
+            "consciousness": "new_confusion",
+            "supplemental_oxygen": true,
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.197819+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              }
+            }
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.211283+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "occurred_at": "2026-10-14T12:56:32.291466+00:00",
+      "title": "risk.assessed",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 10,
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "risk.assessed",
+        "source_agent": "patient_risk",
+        "occurred_at": "2026-10-14T12:56:32.291466+00:00",
+        "received_at": "2026-10-14T12:56:32.291466+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "payload": {
+          "prediction_id": "2c81ca24-4373-5411-a9a7-528e76657f80",
+          "result": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "probabilities": {
+              "low": 0.0,
+              "medium": 0.0,
+              "high": 0.0,
+              "critical": 1.0
+            },
+            "model_version": "pilot_v2_baseline_v1:random_forest",
+            "advisory_only": true,
+            "reference_rule_explanation": {
+              "prediction_status": "ready",
+              "urgency_label": "critical",
+              "reference_total": 19,
+              "component_scores": {
+                "respiratory_rate_bpm": 3,
+                "spo2_pct": 3,
+                "systolic_bp_mmhg": 3,
+                "heart_rate_bpm": 3,
+                "temperature_c": 2,
+                "consciousness": 3,
+                "supplemental_oxygen": 2
+              },
+              "observed_score_subtotal": 19,
+              "score_completeness": "complete",
+              "observed_trigger": "aggregate_at_least_7",
+              "staff_review_required": true,
+              "missing_fields": [],
+              "issues": [],
+              "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+              "label_version": "news2_scale1_queue_v1"
+            },
+            "model_explanation": "not implemented",
+            "probability_calibration": "not calibrated",
+            "evaluated_at": "2026-10-14T12:56:32.219165+00:00"
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "risk_predictions:2c81ca24-4373-5411-a9a7-528e76657f80",
+      "occurred_at": "2026-10-14T12:56:32.293576+00:00",
+      "title": "Current urgency result",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "kind": "prediction",
+      "status": "available",
+      "evidence": {
+        "source_table": "risk_predictions",
+        "prediction_id": "2c81ca24-4373-5411-a9a7-528e76657f80",
+        "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "urgency": "critical",
+        "status": "available",
+        "probabilities": {
+          "low": 0.0,
+          "medium": 0.0,
+          "high": 0.0,
+          "critical": 1.0
+        },
+        "model_version": "pilot_v2_baseline_v1:random_forest",
+        "explanation": {
+          "prediction_status": "ready",
+          "urgency_label": "critical",
+          "probabilities": {
+            "low": 0.0,
+            "medium": 0.0,
+            "high": 0.0,
+            "critical": 1.0
+          },
+          "model_version": "pilot_v2_baseline_v1:random_forest",
+          "advisory_only": true,
+          "reference_rule_explanation": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "reference_total": 19,
+            "component_scores": {
+              "respiratory_rate_bpm": 3,
+              "spo2_pct": 3,
+              "systolic_bp_mmhg": 3,
+              "heart_rate_bpm": 3,
+              "temperature_c": 2,
+              "consciousness": 3,
+              "supplemental_oxygen": 2
+            },
+            "observed_score_subtotal": 19,
+            "score_completeness": "complete",
+            "observed_trigger": "aggregate_at_least_7",
+            "staff_review_required": true,
+            "missing_fields": [],
+            "issues": [],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          },
+          "model_explanation": "not implemented",
+          "probability_calibration": "not calibrated",
+          "evaluated_at": "2026-10-14T12:56:32.219165+00:00"
+        },
+        "created_at": "2026-10-14T12:56:32.293576+00:00"
+      }
+    },
+    {
+      "id": "forecast_predictions:a00e3c55-c58b-54e8-baf5-e413c0ff0bc7",
+      "occurred_at": "2026-10-14T12:56:32.293945+00:00",
+      "title": "Future forecast result",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "kind": "prediction",
+      "status": "not_at_risk",
+      "evidence": {
+        "source_table": "forecast_predictions",
+        "forecast_prediction_id": "a00e3c55-c58b-54e8-baf5-e413c0ff0bc7",
+        "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "source_event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "prediction_status": "not_at_risk",
+        "probability": null,
+        "threshold": 0.5,
+        "horizon_minutes": 30,
+        "lookback_minutes": 30,
+        "prediction_as_of": "2026-10-14T12:56:32.199954+00:00",
+        "evaluated_at": "2026-10-14T12:56:32.291359+00:00",
+        "model_version": null,
+        "feature_version": "physiology_history_30m_v1",
+        "endpoint_version": "first_high_critical_within_30m_v1",
+        "evidence": {
+          "prediction_status": "not_at_risk",
+          "probability": null,
+          "threshold": 0.5,
+          "horizon_minutes": 30,
+          "lookback_minutes": 30,
+          "prediction_as_of": "2026-10-14T12:56:32.199954+00:00",
+          "evaluated_at": "2026-10-14T12:56:32.291359+00:00",
+          "patient_id": "SYN-PLAYBACK-URGENT",
+          "encounter_id": "ENC-PLAYBACK-URGENT",
+          "source_event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+          "source_event_ids": [],
+          "source_observation_ids": [],
+          "source_timestamps": [],
+          "features": null,
+          "model_version": null,
+          "feature_version": "physiology_history_30m_v1",
+          "endpoint_version": "first_high_critical_within_30m_v1",
+          "advisory_only": true,
+          "probability_calibration": "uncalibrated synthetic event probability",
+          "reason": "already_high_or_critical",
+          "reference": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "reference_total": 19,
+            "component_scores": {
+              "respiratory_rate_bpm": 3,
+              "spo2_pct": 3,
+              "systolic_bp_mmhg": 3,
+              "heart_rate_bpm": 3,
+              "temperature_c": 2,
+              "consciousness": 3,
+              "supplemental_oxygen": 2
+            },
+            "observed_score_subtotal": 19,
+            "score_completeness": "complete",
+            "observed_trigger": "aggregate_at_least_7",
+            "staff_review_required": true,
+            "missing_fields": [],
+            "issues": [],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "created_at": "2026-10-14T12:56:32.293945+00:00"
+      }
+    },
+    {
+      "id": "agent_actions:348c6ec5-9f2d-4dc7-8249-11bf7a92140f",
+      "occurred_at": "2026-10-14T12:56:32.294157+00:00",
+      "title": "risk_assessed",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "348c6ec5-9f2d-4dc7-8249-11bf7a92140f",
+        "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "agent": "patient_risk",
+        "action": "risk_assessed",
+        "reason": "Current advisory: ready; future forecast: not_at_risk",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.294157+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:4741e0ea-5759-5884-ba8a-9169efebf1fc:completed",
+      "occurred_at": "2026-10-14T12:56:32.294239+00:00",
+      "title": "vitals.assessed processed",
+      "actor": "worker",
+      "department": "observations",
+      "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 9,
+        "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "vitals.assessed",
+        "source_agent": "vitals_monitoring",
+        "occurred_at": "2026-10-14T12:56:32.209364+00:00",
+        "received_at": "2026-10-14T12:56:32.209364+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 30,
+            "spo2_pct": 90,
+            "systolic_bp_mmhg": 80,
+            "heart_rate_bpm": 140,
+            "temperature_c": 39.1,
+            "consciousness": "new_confusion",
+            "supplemental_oxygen": true,
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.209256+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.197819+00:00",
+                "available_at": "2026-10-14T12:56:32.197819+00:00",
+                "status": "valid"
+              }
+            }
+          },
+          "reference": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "reference_total": 19,
+            "component_scores": {
+              "respiratory_rate_bpm": 3,
+              "spo2_pct": 3,
+              "systolic_bp_mmhg": 3,
+              "heart_rate_bpm": 3,
+              "temperature_c": 2,
+              "consciousness": 3,
+              "supplemental_oxygen": 2
+            },
+            "observed_score_subtotal": 19,
+            "score_completeness": "complete",
+            "observed_trigger": "aggregate_at_least_7",
+            "staff_review_required": true,
+            "missing_fields": [],
+            "issues": [],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.294239+00:00"
+      }
+    },
+    {
+      "id": "alerts:4ec43104-9c31-542c-831d-c01d00b304fc",
+      "occurred_at": "2026-10-14T12:56:32.303667+00:00",
+      "title": "Coordinator staff review request",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "review_request",
+      "status": "awaiting_review",
+      "evidence": {
+        "source_table": "alerts",
+        "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "alert_key": "4ec43104-9c31-542c-831d-c01d00b304fc",
+        "indicator": "Model: critical; separate reference rule: critical",
+        "urgency": "critical",
+        "required_action": "Review the synthetic observations; confirm or override the advisory priority.",
+        "created_at": "2026-10-14T12:56:32.303667+00:00",
+        "prediction_id": "2c81ca24-4373-5411-a9a7-528e76657f80",
+        "kind": "urgency",
+        "evidence": {
+          "prediction_status": "ready",
+          "urgency_label": "critical",
+          "probabilities": {
+            "low": 0.0,
+            "medium": 0.0,
+            "high": 0.0,
+            "critical": 1.0
+          },
+          "model_version": "pilot_v2_baseline_v1:random_forest",
+          "advisory_only": true,
+          "reference_rule_explanation": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "reference_total": 19,
+            "component_scores": {
+              "respiratory_rate_bpm": 3,
+              "spo2_pct": 3,
+              "systolic_bp_mmhg": 3,
+              "heart_rate_bpm": 3,
+              "temperature_c": 2,
+              "consciousness": 3,
+              "supplemental_oxygen": 2
+            },
+            "observed_score_subtotal": 19,
+            "score_completeness": "complete",
+            "observed_trigger": "aggregate_at_least_7",
+            "staff_review_required": true,
+            "missing_fields": [],
+            "issues": [],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          },
+          "model_explanation": "not implemented",
+          "probability_calibration": "not calibrated",
+          "evaluated_at": "2026-10-14T12:56:32.219165+00:00"
+        },
+        "signature": "eda1c134c64c9739e51df66526eae832dc2da3502e395538a6887ad288671091",
+        "forecast_prediction_id": null,
+        "status": "open",
+        "evidence_scope": "creation_fields"
+      }
+    },
+    {
+      "id": "agent_actions:39bb70f8-f21d-4b45-9322-6d258ed0fb47",
+      "occurred_at": "2026-10-14T12:56:32.303811+00:00",
+      "title": "advisory_routed",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "39bb70f8-f21d-4b45-9322-6d258ed0fb47",
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "agent": "coordinator",
+        "action": "advisory_routed",
+        "reason": "Applied simulation alert policy; staff retain final control",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.303811+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:ba1b1947-1117-5cc8-bd90-8798dfbc7a75:completed",
+      "occurred_at": "2026-10-14T12:56:32.303886+00:00",
+      "title": "risk.assessed processed",
+      "actor": "worker",
+      "department": "ml",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 10,
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "risk.assessed",
+        "source_agent": "patient_risk",
+        "occurred_at": "2026-10-14T12:56:32.291466+00:00",
+        "received_at": "2026-10-14T12:56:32.291466+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+        "payload": {
+          "prediction_id": "2c81ca24-4373-5411-a9a7-528e76657f80",
+          "result": {
+            "prediction_status": "ready",
+            "urgency_label": "critical",
+            "probabilities": {
+              "low": 0.0,
+              "medium": 0.0,
+              "high": 0.0,
+              "critical": 1.0
+            },
+            "model_version": "pilot_v2_baseline_v1:random_forest",
+            "advisory_only": true,
+            "reference_rule_explanation": {
+              "prediction_status": "ready",
+              "urgency_label": "critical",
+              "reference_total": 19,
+              "component_scores": {
+                "respiratory_rate_bpm": 3,
+                "spo2_pct": 3,
+                "systolic_bp_mmhg": 3,
+                "heart_rate_bpm": 3,
+                "temperature_c": 2,
+                "consciousness": 3,
+                "supplemental_oxygen": 2
+              },
+              "observed_score_subtotal": 19,
+              "score_completeness": "complete",
+              "observed_trigger": "aggregate_at_least_7",
+              "staff_review_required": true,
+              "missing_fields": [],
+              "issues": [],
+              "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+              "label_version": "news2_scale1_queue_v1"
+            },
+            "model_explanation": "not implemented",
+            "probability_calibration": "not calibrated",
+            "evaluated_at": "2026-10-14T12:56:32.219165+00:00"
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.303886+00:00"
+      }
+    },
+    {
+      "id": "alerts:4ec43104-9c31-542c-831d-c01d00b304fc:acknowledged",
+      "occurred_at": "2026-10-14T12:56:32.320986+00:00",
+      "title": "Staff acknowledged review",
+      "actor": "playback-staff",
+      "department": "observations",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "staff_action",
+      "status": "acknowledged",
+      "evidence": {
+        "source_table": "alerts",
+        "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "acknowledged_at": "2026-10-14T12:56:32.320986+00:00",
+        "acknowledged_by": "playback-staff",
+        "status": "acknowledged",
+        "evidence_scope": "recorded_acknowledgement_fields"
+      }
+    },
+    {
+      "id": "staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+      "occurred_at": "2026-10-14T12:56:32.326985+00:00",
+      "title": "Staff overridden",
+      "actor": "playback-staff",
+      "department": "observations",
+      "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+      "kind": "staff_decision",
+      "status": "overridden",
+      "evidence": {
+        "source_table": "staff_decisions",
+        "decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+        "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "actor": "playback-staff",
+        "reason": "Synthetic staff review: record an explicit high queue priority for this demonstration.",
+        "decision": "overridden",
+        "previous_value": "critical",
+        "new_value": "high",
+        "created_at": "2026-10-14T12:56:32.326985+00:00",
+        "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc"
+      }
+    },
+    {
+      "id": "workflow_events:e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "occurred_at": "2026-10-14T12:56:32.336689+00:00",
+      "title": "schedule.requested",
+      "actor": "playback-staff",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 11,
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "schedule.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.336689+00:00",
+        "received_at": "2026-10-14T12:56:32.336689+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "payload": {
+          "resource": "review_room_a",
+          "requested_slot": "2026-10-15T01:00:00+00:00",
+          "priority": 2,
+          "reason": "Arrange a synthetic follow-up using the saved staff-reviewed priority.",
+          "synthetic": true,
+          "review_source": {
+            "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+            "decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+            "alert_revision": 2,
+            "staff_urgency": "high"
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "schedule_history:1d187eda-fd11-502e-87b3-f8ae817a1bc9",
+      "occurred_at": "2026-10-14T12:56:32.336689+00:00",
+      "title": "Scheduling: schedule_requested",
+      "actor": "playback-staff",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "department_history",
+      "status": "pending",
+      "evidence": {
+        "source_table": "schedule_history",
+        "sequence": 1,
+        "history_id": "1d187eda-fd11-502e-87b3-f8ae817a1bc9",
+        "appointment_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "actor": "playback-staff",
+        "action": "schedule_requested",
+        "reason": "Arrange a synthetic follow-up using the saved staff-reviewed priority.",
+        "recorded_at": "2026-10-14T12:56:32.336689+00:00",
+        "previous_state": null,
+        "new_state": {
+          "status": "pending",
+          "priority": 2,
+          "slot": "2026-10-15T01:00:00+00:00",
+          "owner": null,
+          "revision": 0
+        },
+        "command_payload": null,
+        "source_event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab"
+      }
+    },
+    {
+      "id": "schedule_history:a3fabe0b-94cf-58ef-a3b9-b04f0c839e38",
+      "occurred_at": "2026-10-14T12:56:32.347983+00:00",
+      "title": "Scheduling: schedule_assessed",
+      "actor": "scheduler",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "department_history",
+      "status": "proposed",
+      "evidence": {
+        "source_table": "schedule_history",
+        "sequence": 2,
+        "history_id": "a3fabe0b-94cf-58ef-a3b9-b04f0c839e38",
+        "appointment_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "actor": "scheduler",
+        "action": "schedule_assessed",
+        "reason": "Requested slot is available; staff confirmation required",
+        "recorded_at": "2026-10-14T12:56:32.347983+00:00",
+        "previous_state": {
+          "status": "pending",
+          "priority": 2,
+          "slot": "2026-10-15T01:00:00+00:00",
+          "owner": null,
+          "revision": 0
+        },
+        "new_state": {
+          "status": "proposed",
+          "priority": 2,
+          "slot": "2026-10-15T01:00:00+00:00",
+          "owner": null,
+          "revision": 1
+        },
+        "command_payload": null,
+        "source_event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab"
+      }
+    },
+    {
+      "id": "agent_actions:6626d79f-36cd-47d9-a647-3171c26686a8",
+      "occurred_at": "2026-10-14T12:56:32.350185+00:00",
+      "title": "schedule_assessed",
+      "actor": "scheduler",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "6626d79f-36cd-47d9-a647-3171c26686a8",
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "agent": "scheduler",
+        "action": "schedule_assessed",
+        "reason": "Scheduling request evaluated; see persisted appointment history for the outcome",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.350185+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:e87d5493-8b02-4da4-a5a4-5da48419dbab:completed",
+      "occurred_at": "2026-10-14T12:56:32.350260+00:00",
+      "title": "schedule.requested processed",
+      "actor": "worker",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 11,
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "schedule.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.336689+00:00",
+        "received_at": "2026-10-14T12:56:32.336689+00:00",
+        "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+        "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+        "payload": {
+          "resource": "review_room_a",
+          "requested_slot": "2026-10-15T01:00:00+00:00",
+          "priority": 2,
+          "reason": "Arrange a synthetic follow-up using the saved staff-reviewed priority.",
+          "synthetic": true,
+          "review_source": {
+            "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+            "decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+            "alert_revision": 2,
+            "staff_urgency": "high"
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.350260+00:00"
+      }
+    },
+    {
+      "id": "schedule_history:3a91b4e8-ad45-4395-9023-6224c2b81a96",
+      "occurred_at": "2026-10-14T12:56:32.362229+00:00",
+      "title": "Scheduling: confirm",
+      "actor": "playback-staff",
+      "department": "scheduling",
+      "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+      "event_type": "schedule.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+      "causation_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+      "kind": "department_history",
+      "status": "confirmed",
+      "evidence": {
+        "source_table": "schedule_history",
+        "sequence": 3,
+        "history_id": "3a91b4e8-ad45-4395-9023-6224c2b81a96",
+        "appointment_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+        "actor": "playback-staff",
+        "action": "confirm",
+        "reason": "Staff accepts the proposed synthetic slot.",
+        "recorded_at": "2026-10-14T12:56:32.362229+00:00",
+        "previous_state": {
+          "status": "proposed",
+          "priority": 2,
+          "slot": "2026-10-15T01:00:00+00:00",
+          "owner": null,
+          "revision": 1
+        },
+        "new_state": {
+          "status": "confirmed",
+          "priority": 2,
+          "slot": "2026-10-15T01:00:00+00:00",
+          "owner": "playback-staff",
+          "revision": 2
+        },
+        "command_payload": {
+          "action": "confirm",
+          "reason": "Staff accepts the proposed synthetic slot.",
+          "revision": 1
+        },
+        "source_event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab"
+      }
+    },
+    {
+      "id": "workflow_events:4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "occurred_at": "2026-10-14T12:56:32.380826+00:00",
+      "title": "lab.requested",
+      "actor": "playback-staff",
+      "department": "laboratory",
+      "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "event_type": "lab.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 12,
+        "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "lab.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.380826+00:00",
+        "received_at": "2026-10-14T12:56:32.380826+00:00",
+        "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "causation_id": null,
+        "payload": {
+          "result_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+          "test_name": "haemoglobin",
+          "simulation_outcome": "released",
+          "synthetic": true
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "lab_history:6a1ed583-53f0-56cd-b2f6-675520aec2f8",
+      "occurred_at": "2026-10-14T12:56:32.380826+00:00",
+      "title": "Laboratory: pending",
+      "actor": "playback-staff",
+      "department": "laboratory",
+      "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "event_type": "lab.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "pending",
+      "evidence": {
+        "source_table": "lab_history",
+        "sequence": 3,
+        "history_id": "6a1ed583-53f0-56cd-b2f6-675520aec2f8",
+        "result_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "previous_status": null,
+        "status": "pending",
+        "value": null,
+        "unit": "g/dL",
+        "failure_reason": null,
+        "recorded_at": "2026-10-14T12:56:32.380826+00:00",
+        "actor": "playback-staff",
+        "reason": "Simulated lab request submitted; awaiting the separate worker",
+        "source_event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135"
+      }
+    },
+    {
+      "id": "workflow_events:77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "occurred_at": "2026-10-14T12:56:32.388453+00:00",
+      "title": "pharmacy.requested",
+      "actor": "playback-staff",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 13,
+        "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "pharmacy.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.388453+00:00",
+        "received_at": "2026-10-14T12:56:32.388453+00:00",
+        "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "causation_id": null,
+        "payload": {
+          "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+          "medication_code": "MED-DEMO-A",
+          "quantity": 1,
+          "scenario": "normal",
+          "synthetic": true
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "pharmacy_history:1",
+      "occurred_at": "2026-10-14T12:56:32.388453+00:00",
+      "title": "Pharmacy: pending",
+      "actor": "playback-staff",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "pending",
+      "evidence": {
+        "source_table": "pharmacy_history",
+        "sequence": 1,
+        "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "status": "pending",
+        "recorded_at": "2026-10-14T12:56:32.388453+00:00",
+        "actor": "playback-staff",
+        "reason": "Inventory check submitted; awaiting the separate worker",
+        "source_event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f"
+      }
+    },
+    {
+      "id": "lab_history:ce4136f3-c8e2-54b1-90a5-5b57e2f72275",
+      "occurred_at": "2026-10-14T12:56:32.397741+00:00",
+      "title": "Laboratory: released",
+      "actor": "lab_results",
+      "department": "laboratory",
+      "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "event_type": "lab.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "released",
+      "evidence": {
+        "source_table": "lab_history",
+        "sequence": 4,
+        "history_id": "ce4136f3-c8e2-54b1-90a5-5b57e2f72275",
+        "result_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "previous_status": "pending",
+        "status": "released",
+        "value": 13.5,
+        "unit": "g/dL",
+        "failure_reason": null,
+        "recorded_at": "2026-10-14T12:56:32.397741+00:00",
+        "actor": "lab_results",
+        "reason": "Simulated lab result released",
+        "source_event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135"
+      }
+    },
+    {
+      "id": "agent_actions:a0935fe8-c13b-41c7-ad00-916f42303f6d",
+      "occurred_at": "2026-10-14T12:56:32.397884+00:00",
+      "title": "lab_released",
+      "actor": "lab_results",
+      "department": "laboratory",
+      "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "event_type": "lab.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "a0935fe8-c13b-41c7-ad00-916f42303f6d",
+        "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "agent": "lab_results",
+        "action": "lab_released",
+        "reason": "Simulated lab result released",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.397884+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:4e377bdd-7f8b-4914-b0c4-04e30a3fe135:completed",
+      "occurred_at": "2026-10-14T12:56:32.397951+00:00",
+      "title": "lab.requested processed",
+      "actor": "worker",
+      "department": "laboratory",
+      "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "event_type": "lab.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 12,
+        "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "lab.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.380826+00:00",
+        "received_at": "2026-10-14T12:56:32.380826+00:00",
+        "correlation_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+        "causation_id": null,
+        "payload": {
+          "result_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+          "test_name": "haemoglobin",
+          "simulation_outcome": "released",
+          "synthetic": true
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.397951+00:00"
+      }
+    },
+    {
+      "id": "api_responses:cbca6be2-8fef-5925-ad2a-a200345a302d",
+      "occurred_at": "2026-10-14T12:56:32.411421+00:00",
+      "title": "Pharmacy HTTP attempt 1",
+      "actor": "pharmacy",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "transport_attempt",
+      "status": "success",
+      "evidence": {
+        "source_table": "api_responses",
+        "response_id": "cbca6be2-8fef-5925-ad2a-a200345a302d",
+        "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "status_code": 200,
+        "payload": {
+          "available_quantity": 24,
+          "medication_code": "MED-DEMO-A",
+          "quantity": 1,
+          "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+          "status": "available",
+          "synthetic": true
+        },
+        "outcome": "success",
+        "received_at": "2026-10-14T12:56:32.411421+00:00",
+        "attempt_number": 1,
+        "failure_code": null,
+        "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "service": "pharmacy",
+        "timestamp_note": "Storage records attempts when outcomes are persisted; individual HTTP timing is unavailable."
+      }
+    },
+    {
+      "id": "pharmacy_history:2",
+      "occurred_at": "2026-10-14T12:56:32.411421+00:00",
+      "title": "Pharmacy: available",
+      "actor": "pharmacy",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "available",
+      "evidence": {
+        "source_table": "pharmacy_history",
+        "sequence": 2,
+        "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "status": "available",
+        "recorded_at": "2026-10-14T12:56:32.411421+00:00",
+        "actor": "pharmacy",
+        "reason": "Synthetic inventory check: available",
+        "source_event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f"
+      }
+    },
+    {
+      "id": "agent_actions:389c7fff-8113-4c52-a76b-44c98e3b1264",
+      "occurred_at": "2026-10-14T12:56:32.411651+00:00",
+      "title": "pharmacy_checked",
+      "actor": "pharmacy",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "389c7fff-8113-4c52-a76b-44c98e3b1264",
+        "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "agent": "pharmacy",
+        "action": "pharmacy_checked",
+        "reason": "Synthetic inventory check: available",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.411651+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:77b49c41-cb4c-44fd-8c32-8d260afe8b3f:completed",
+      "occurred_at": "2026-10-14T12:56:32.411720+00:00",
+      "title": "pharmacy.requested processed",
+      "actor": "worker",
+      "department": "pharmacy",
+      "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "event_type": "pharmacy.requested",
+      "source_agent": "playback-staff",
+      "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 13,
+        "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "event_type": "pharmacy.requested",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.388453+00:00",
+        "received_at": "2026-10-14T12:56:32.388453+00:00",
+        "correlation_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+        "causation_id": null,
+        "payload": {
+          "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+          "medication_code": "MED-DEMO-A",
+          "quantity": 1,
+          "scenario": "normal",
+          "synthetic": true
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.411720+00:00"
+      }
+    },
+    {
+      "id": "handover_drafts:577bd992-07d4-42a0-a52d-63305cbb97b8",
+      "occurred_at": "2026-10-14T12:56:32.428780+00:00",
+      "title": "Administrative handover draft saved",
+      "actor": "playback-staff",
+      "department": "handovers",
+      "event_id": null,
+      "event_type": null,
+      "source_agent": null,
+      "correlation_id": null,
+      "causation_id": null,
+      "kind": "staff_action",
+      "status": "awaiting_review",
+      "evidence": {
+        "source_table": "handover_drafts",
+        "draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8",
+        "patient_id": "SYN-PLAYBACK-URGENT",
+        "encounter_id": "ENC-PLAYBACK-URGENT",
+        "prepared_by": "playback-staff",
+        "captured_at": "2026-10-14T12:56:32.428780+00:00",
+        "generator_version": "administrative_templates_v2",
+        "generated_summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+        "generated_tasks": [
+          "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]"
+        ],
+        "source_snapshot": {
+          "captured_at": "2026-10-14T12:56:32.428780+00:00",
+          "encounter": {
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "status": "open",
+            "patient_status": "active"
+          },
+          "labs": [
+            {
+              "result_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+              "test_name": "haemoglobin",
+              "status": "released",
+              "value": 13.5,
+              "unit": "g/dL",
+              "requested_by": "playback-staff",
+              "requested_at": "2026-10-14T12:56:32.380826+00:00",
+              "updated_at": "2026-10-14T12:56:32.397741+00:00",
+              "failure_reason": null
+            }
+          ],
+          "appointments": [
+            {
+              "appointment_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+              "resource": "review_room_a",
+              "slot": "2026-10-15T01:00:00+00:00",
+              "status": "confirmed",
+              "priority": 2,
+              "owner": "playback-staff",
+              "requested_by": "playback-staff",
+              "revision": 2,
+              "updated_at": "2026-10-14T12:56:32.362229+00:00",
+              "source_alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+              "source_decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+              "reviewed_priority": "high"
+            }
+          ],
+          "alerts": [
+            {
+              "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+              "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+              "kind": "urgency",
+              "urgency": "critical",
+              "staff_urgency": "high",
+              "status": "resolved",
+              "owner": "playback-staff",
+              "revision": 2,
+              "created_at": "2026-10-14T12:56:32.303667+00:00",
+              "acknowledged_at": "2026-10-14T12:56:32.320986+00:00"
+            }
+          ],
+          "decisions": [
+            {
+              "decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+              "alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+              "actor": "playback-staff",
+              "decision": "overridden",
+              "previous_value": "critical",
+              "new_value": "high",
+              "reason": "Synthetic staff review: record an explicit high queue priority for this demonstration.",
+              "created_at": "2026-10-14T12:56:32.326985+00:00"
+            }
+          ],
+          "pharmacy_checks": [
+            {
+              "request_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+              "medication_code": "MED-DEMO-A",
+              "quantity": 1,
+              "status": "available",
+              "available_quantity": 24,
+              "requested_by": "playback-staff",
+              "requested_at": "2026-10-14T12:56:32.388453+00:00",
+              "completed_at": "2026-10-14T12:56:32.411421+00:00",
+              "failure_code": null,
+              "failure_reason": null
+            }
+          ],
+          "insurance_checks": [],
+          "handovers": [],
+          "handover_tasks": [],
+          "events": [
+            {
+              "event_id": "45e42ff7-b459-47c8-9a7f-6fec21324d5f",
+              "event_type": "patient.registered",
+              "processing_status": "completed",
+              "source_agent": "playback-staff",
+              "received_at": "2026-10-14T12:56:32.182806+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "aedae73d-7db6-4cbe-b348-9ce1a600334d",
+              "event_type": "observations.submitted",
+              "processing_status": "completed",
+              "source_agent": "playback-staff",
+              "received_at": "2026-10-14T12:56:32.199954+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "4741e0ea-5759-5884-ba8a-9169efebf1fc",
+              "event_type": "vitals.assessed",
+              "processing_status": "completed",
+              "source_agent": "vitals_monitoring",
+              "received_at": "2026-10-14T12:56:32.209364+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "ba1b1947-1117-5cc8-bd90-8798dfbc7a75",
+              "event_type": "risk.assessed",
+              "processing_status": "completed",
+              "source_agent": "patient_risk",
+              "received_at": "2026-10-14T12:56:32.291466+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+              "event_type": "schedule.requested",
+              "processing_status": "completed",
+              "source_agent": "playback-staff",
+              "received_at": "2026-10-14T12:56:32.336689+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "4e377bdd-7f8b-4914-b0c4-04e30a3fe135",
+              "event_type": "lab.requested",
+              "processing_status": "completed",
+              "source_agent": "playback-staff",
+              "received_at": "2026-10-14T12:56:32.380826+00:00",
+              "retry_count": 0
+            },
+            {
+              "event_id": "77b49c41-cb4c-44fd-8c32-8d260afe8b3f",
+              "event_type": "pharmacy.requested",
+              "processing_status": "completed",
+              "source_agent": "playback-staff",
+              "received_at": "2026-10-14T12:56:32.388453+00:00",
+              "retry_count": 0
+            }
+          ],
+          "priority_proposals": []
+        },
+        "outstanding_work": [
+          {
+            "Work": "Track confirmed appointment; record completion after slot ends",
+            "Owner": "playback-staff",
+            "State": "confirmed",
+            "Workspace": "Scheduling",
+            "Source table": "appointments",
+            "Source ID": "e87d5493-8b02-4da4-a5a4-5da48419dbab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handover_history:d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+      "occurred_at": "2026-10-14T12:56:32.437520+00:00",
+      "title": "Handovers: created",
+      "actor": "playback-staff",
+      "department": "handovers",
+      "event_id": null,
+      "event_type": null,
+      "source_agent": null,
+      "correlation_id": null,
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "pending",
+      "evidence": {
+        "source_table": "handover_history",
+        "sequence": 1,
+        "command_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+        "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+        "actor": "playback-staff",
+        "action": "created",
+        "reason": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+        "recorded_at": "2026-10-14T12:56:32.437520+00:00",
+        "previous_state": null,
+        "new_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "pending",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": null,
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.437288+00:00",
+            "cancelled_at": null,
+            "revision": 0,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "pending",
+              "completed_by": null,
+              "completed_at": null,
+              "completion_note": null
+            }
+          ]
+        },
+        "command_payload": {
+          "patient_id": "SYN-PLAYBACK-URGENT",
+          "encounter_id": "ENC-PLAYBACK-URGENT",
+          "receiving_owner": "playback-receiver",
+          "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+          "tasks": [
+            "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]"
+          ],
+          "draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8",
+          "reviewed": true
+        },
+        "source_event_id": null
+      }
+    },
+    {
+      "id": "handover_history:dd04345c-bd7c-452f-a696-85d38bf45588",
+      "occurred_at": "2026-10-14T12:56:32.449005+00:00",
+      "title": "Handovers: acknowledge",
+      "actor": "playback-receiver",
+      "department": "handovers",
+      "event_id": null,
+      "event_type": null,
+      "source_agent": null,
+      "correlation_id": null,
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "acknowledged",
+      "evidence": {
+        "source_table": "handover_history",
+        "sequence": 2,
+        "command_id": "dd04345c-bd7c-452f-a696-85d38bf45588",
+        "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+        "actor": "playback-receiver",
+        "action": "acknowledge",
+        "reason": "Synthetic administrative responsibility tracking: acknowledge",
+        "recorded_at": "2026-10-14T12:56:32.449005+00:00",
+        "previous_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "pending",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": null,
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.437288+00:00",
+            "cancelled_at": null,
+            "revision": 0,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "pending",
+              "completed_by": null,
+              "completed_at": null,
+              "completion_note": null
+            }
+          ]
+        },
+        "new_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "acknowledged",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": "2026-10-14T12:56:32.448798+00:00",
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.448798+00:00",
+            "cancelled_at": null,
+            "revision": 1,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "pending",
+              "completed_by": null,
+              "completed_at": null,
+              "completion_note": null
+            }
+          ]
+        },
+        "command_payload": {
+          "revision": 0,
+          "action": "acknowledge",
+          "reason": "Synthetic administrative responsibility tracking: acknowledge",
+          "task_id": null
+        },
+        "source_event_id": null
+      }
+    },
+    {
+      "id": "handover_history:635d5d99-4736-4db5-939f-0012c63b0857",
+      "occurred_at": "2026-10-14T12:56:32.467158+00:00",
+      "title": "Handovers: complete_task",
+      "actor": "playback-receiver",
+      "department": "handovers",
+      "event_id": null,
+      "event_type": null,
+      "source_agent": null,
+      "correlation_id": null,
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "acknowledged",
+      "evidence": {
+        "source_table": "handover_history",
+        "sequence": 3,
+        "command_id": "635d5d99-4736-4db5-939f-0012c63b0857",
+        "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+        "actor": "playback-receiver",
+        "action": "complete_task",
+        "reason": "Synthetic administrative responsibility tracking: complete_task",
+        "recorded_at": "2026-10-14T12:56:32.467158+00:00",
+        "previous_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "acknowledged",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": "2026-10-14T12:56:32.448798+00:00",
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.448798+00:00",
+            "cancelled_at": null,
+            "revision": 1,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "pending",
+              "completed_by": null,
+              "completed_at": null,
+              "completion_note": null
+            }
+          ]
+        },
+        "new_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "acknowledged",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": "2026-10-14T12:56:32.448798+00:00",
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.466978+00:00",
+            "cancelled_at": null,
+            "revision": 2,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "completed",
+              "completed_by": "playback-receiver",
+              "completed_at": "2026-10-14T12:56:32.466978+00:00",
+              "completion_note": "Synthetic administrative responsibility tracking: complete_task"
+            }
+          ]
+        },
+        "command_payload": {
+          "revision": 1,
+          "action": "complete_task",
+          "reason": "Synthetic administrative responsibility tracking: complete_task",
+          "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de"
+        },
+        "source_event_id": null
+      }
+    },
+    {
+      "id": "handover_history:414dd97d-e95e-4c41-806d-b63712e1861c",
+      "occurred_at": "2026-10-14T12:56:32.479939+00:00",
+      "title": "Handovers: complete",
+      "actor": "playback-receiver",
+      "department": "handovers",
+      "event_id": null,
+      "event_type": null,
+      "source_agent": null,
+      "correlation_id": null,
+      "causation_id": null,
+      "kind": "department_history",
+      "status": "completed",
+      "evidence": {
+        "source_table": "handover_history",
+        "sequence": 4,
+        "command_id": "414dd97d-e95e-4c41-806d-b63712e1861c",
+        "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+        "actor": "playback-receiver",
+        "action": "complete",
+        "reason": "Synthetic administrative responsibility tracking: complete",
+        "recorded_at": "2026-10-14T12:56:32.479939+00:00",
+        "previous_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "acknowledged",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": "2026-10-14T12:56:32.448798+00:00",
+            "completed_at": null,
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.466978+00:00",
+            "cancelled_at": null,
+            "revision": 2,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "completed",
+              "completed_by": "playback-receiver",
+              "completed_at": "2026-10-14T12:56:32.466978+00:00",
+              "completion_note": "Synthetic administrative responsibility tracking: complete_task"
+            }
+          ]
+        },
+        "new_state": {
+          "handover": {
+            "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+            "patient_id": "SYN-PLAYBACK-URGENT",
+            "outgoing_owner": "playback-staff",
+            "receiving_owner": "playback-receiver",
+            "pending_work": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+            "status": "completed",
+            "created_at": "2026-10-14T12:56:32.437288+00:00",
+            "acknowledged_at": "2026-10-14T12:56:32.448798+00:00",
+            "completed_at": "2026-10-14T12:56:32.479782+00:00",
+            "encounter_id": "ENC-PLAYBACK-URGENT",
+            "summary": "Administrative handover for patient SYN-PLAYBACK-URGENT, encounter ENC-PLAYBACK-URGENT.\nSaved records captured at 2026-10-14T12:56:32.428780+00:00 (UTC).\nStaff review is required. These are workflow facts and administrative suggestions.\nAdvisory alerts: resolved: 1.\nSaved staff reviews: overridden: 1.\nAppointments: confirmed: 1.\nSimulated labs: released: 1.\nMock pharmacy checks: available: 1.\nMock insurance checks: none recorded.\nLatest saved review: overridden by playback-staff; staff priority high [staff_decisions:6060b7b3-8cca-40ef-9da3-e176cfea03b5].\nEarliest active appointment record: 2026-10-15T01:00:00+00:00 (UTC), review_room_a, confirmed; booking owner playback-staff [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab].\nOutstanding tracked work: 1 item(s). See source records for IDs, owners, times and details.",
+            "context_snapshot": "{\"captured_at\": \"2026-10-14T12:56:32.428780+00:00\", \"encounter\": {\"encounter_id\": \"ENC-PLAYBACK-URGENT\", \"patient_id\": \"SYN-PLAYBACK-URGENT\", \"status\": \"open\", \"patient_status\": \"active\"}, \"labs\": [{\"result_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"test_name\": \"haemoglobin\", \"status\": \"released\", \"value\": 13.5, \"unit\": \"g/dL\", \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.380826+00:00\", \"updated_at\": \"2026-10-14T12:56:32.397741+00:00\", \"failure_reason\": null}], \"appointments\": [{\"appointment_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"resource\": \"review_room_a\", \"slot\": \"2026-10-15T01:00:00+00:00\", \"status\": \"confirmed\", \"priority\": 2, \"owner\": \"playback-staff\", \"requested_by\": \"playback-staff\", \"revision\": 2, \"updated_at\": \"2026-10-14T12:56:32.362229+00:00\", \"source_alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"source_decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"reviewed_priority\": \"high\"}], \"alerts\": [{\"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"kind\": \"urgency\", \"urgency\": \"critical\", \"staff_urgency\": \"high\", \"status\": \"resolved\", \"owner\": \"playback-staff\", \"revision\": 2, \"created_at\": \"2026-10-14T12:56:32.303667+00:00\", \"acknowledged_at\": \"2026-10-14T12:56:32.320986+00:00\"}], \"decisions\": [{\"decision_id\": \"6060b7b3-8cca-40ef-9da3-e176cfea03b5\", \"alert_id\": \"4ec43104-9c31-542c-831d-c01d00b304fc\", \"actor\": \"playback-staff\", \"decision\": \"overridden\", \"previous_value\": \"critical\", \"new_value\": \"high\", \"reason\": \"Synthetic staff review: record an explicit high queue priority for this demonstration.\", \"created_at\": \"2026-10-14T12:56:32.326985+00:00\"}], \"pharmacy_checks\": [{\"request_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"medication_code\": \"MED-DEMO-A\", \"quantity\": 1, \"status\": \"available\", \"available_quantity\": 24, \"requested_by\": \"playback-staff\", \"requested_at\": \"2026-10-14T12:56:32.388453+00:00\", \"completed_at\": \"2026-10-14T12:56:32.411421+00:00\", \"failure_code\": null, \"failure_reason\": null}], \"insurance_checks\": [], \"handovers\": [], \"handover_tasks\": [], \"events\": [{\"event_id\": \"45e42ff7-b459-47c8-9a7f-6fec21324d5f\", \"event_type\": \"patient.registered\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.182806+00:00\", \"retry_count\": 0}, {\"event_id\": \"aedae73d-7db6-4cbe-b348-9ce1a600334d\", \"event_type\": \"observations.submitted\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.199954+00:00\", \"retry_count\": 0}, {\"event_id\": \"4741e0ea-5759-5884-ba8a-9169efebf1fc\", \"event_type\": \"vitals.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"vitals_monitoring\", \"received_at\": \"2026-10-14T12:56:32.209364+00:00\", \"retry_count\": 0}, {\"event_id\": \"ba1b1947-1117-5cc8-bd90-8798dfbc7a75\", \"event_type\": \"risk.assessed\", \"processing_status\": \"completed\", \"source_agent\": \"patient_risk\", \"received_at\": \"2026-10-14T12:56:32.291466+00:00\", \"retry_count\": 0}, {\"event_id\": \"e87d5493-8b02-4da4-a5a4-5da48419dbab\", \"event_type\": \"schedule.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.336689+00:00\", \"retry_count\": 0}, {\"event_id\": \"4e377bdd-7f8b-4914-b0c4-04e30a3fe135\", \"event_type\": \"lab.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.380826+00:00\", \"retry_count\": 0}, {\"event_id\": \"77b49c41-cb4c-44fd-8c32-8d260afe8b3f\", \"event_type\": \"pharmacy.requested\", \"processing_status\": \"completed\", \"source_agent\": \"playback-staff\", \"received_at\": \"2026-10-14T12:56:32.388453+00:00\", \"retry_count\": 0}], \"priority_proposals\": []}",
+            "updated_at": "2026-10-14T12:56:32.479782+00:00",
+            "cancelled_at": null,
+            "revision": 3,
+            "workflow_version": 1,
+            "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8"
+          },
+          "tasks": [
+            {
+              "task_id": "a15eb147-2d4d-54c6-a621-425b3e1257de",
+              "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+              "position": 0,
+              "description": "Track confirmed appointment; record completion after slot ends [appointments:e87d5493-8b02-4da4-a5a4-5da48419dbab]",
+              "status": "completed",
+              "completed_by": "playback-receiver",
+              "completed_at": "2026-10-14T12:56:32.466978+00:00",
+              "completion_note": "Synthetic administrative responsibility tracking: complete_task"
+            }
+          ]
+        },
+        "command_payload": {
+          "revision": 2,
+          "action": "complete",
+          "reason": "Synthetic administrative responsibility tracking: complete",
+          "task_id": null
+        },
+        "source_event_id": null
+      }
+    }
+  ],
+  "id": "urgent",
+  "title": "Urgent review and handover",
+  "description": "Critical advisory, explicit staff priority review, confirmed appointment, and reviewed administrative handover.",
+  "provenance": {
+    "synthetic_only": true,
+    "generated_at": "2026-10-14T12:56:32.498538+00:00",
+    "schema_version": 10,
+    "frozen": true,
+    "source": "Persisted Services and Worker records from a deleted temporary SQLite database",
+    "mock_transport": "Real loopback HTTP to local Flask simulation services",
+    "model_sources": [
+      {
+        "run_name": "pilot_v2_baseline_v1",
+        "selected_model": "random_forest",
+        "model_sha256": "ac95aabc4eb7c5b486337b33357cc6d2169b94fcc176f30c99e7bf3ac397620f",
+        "selection_record": "selected_model.json"
+      }
+    ],
+    "reserved_test_opened": false,
+    "clinical_validation": false,
+    "animation_measures_execution": false
+  },
+  "verification": {
+    "prediction_status": "ready",
+    "advisory_urgency": "critical",
+    "alert_kind": "urgency",
+    "same_id_replay_created_duplicates": false,
+    "staff_reviewed_priority": "high",
+    "appointment_status": "confirmed",
+    "appointment_id": "e87d5493-8b02-4da4-a5a4-5da48419dbab",
+    "source_alert_id": "4ec43104-9c31-542c-831d-c01d00b304fc",
+    "source_decision_id": "6060b7b3-8cca-40ef-9da3-e176cfea03b5",
+    "handover_status": "completed",
+    "handover_id": "d22e81dc-1bc4-4cb3-9fd9-f2acd9cad0ca",
+    "source_draft_id": "577bd992-07d4-42a0-a52d-63305cbb97b8",
+    "review_required": true,
+    "automatic_booking": false
+  }
+}

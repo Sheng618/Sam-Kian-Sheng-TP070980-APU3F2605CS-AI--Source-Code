@@ -1,0 +1,95 @@
+{
+  "data_provenance": {
+    "dataset_version": "forecast_v1",
+    "development_patients": 609,
+    "development_population_summary": {
+      "class_counts": {
+        "0": 14729,
+        "1": 873
+      },
+      "family_counts": {
+        "fluctuating": 127,
+        "recovering": 88,
+        "stable": 166,
+        "sudden": 93,
+        "worsening": 166
+      },
+      "patients": 640,
+      "positive_episodes": 161,
+      "windows": 15602
+    },
+    "development_rows": 15602,
+    "development_sha256": "d70394b7d8c95323d9d5614a7e8ad98c2aba882b0b9b50232438f13d8561312a",
+    "manifest_sha256": "3bd92380f5bcd9b8b0a8c7be02370bdce49289640dc271860f5c8524751fca55",
+    "reserved_test_opened": false,
+    "source_hashes": {
+      "core/forecast_features.py": "0e65d172379d790feef612ccabcbef6ae205967dbc5497c902569503cab38274",
+      "core/forecast_pipeline.py": "89333b5e31857564d6efe45ee5012cccee5f7e9c6241a973354526b75a11f442",
+      "core/urgency_reference.py": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4"
+    }
+  },
+  "endpoint_version": "first_high_critical_within_30m_v1",
+  "experiment_id": "forecast_v1_development",
+  "feature_version": "physiology_history_30m_v1",
+  "features": [
+    "respiratory_rate_bpm",
+    "spo2_pct",
+    "systolic_bp_mmhg",
+    "heart_rate_bpm",
+    "temperature_c",
+    "consciousness",
+    "supplemental_oxygen",
+    "respiratory_rate_bpm_slope_per_minute",
+    "respiratory_rate_bpm_mean",
+    "respiratory_rate_bpm_std",
+    "spo2_pct_slope_per_minute",
+    "spo2_pct_mean",
+    "spo2_pct_std",
+    "systolic_bp_mmhg_slope_per_minute",
+    "systolic_bp_mmhg_mean",
+    "systolic_bp_mmhg_std",
+    "heart_rate_bpm_slope_per_minute",
+    "heart_rate_bpm_mean",
+    "heart_rate_bpm_std",
+    "temperature_c_slope_per_minute",
+    "temperature_c_mean",
+    "temperature_c_std",
+    "consciousness_changes",
+    "supplemental_oxygen_changes"
+  ],
+  "files": {
+    "comparison.md": "e3cdb1fcc8382704587ab2ce79116d2f9692f288e8654b55ebd660b24bb54a02",
+    "config_snapshot.json": "ff2206c744c114ed307f2811f02355411680bad345e674da24f31b0da0d26fda",
+    "data_provenance.json": "0d3dcf92a264a02f36d32aed46a9fc223e2ff946536ff790355ee47e1579d6e2",
+    "environment.json": "49b95507b7520da846a2602dde294382a0281f2c6fe45276865eaf12cb484390",
+    "fold_assignments.jsonl": "8e5120f7a6c98b8dfbc69e310e97bb981899bde5c051584b64aed63b8420dece",
+    "metrics.json": "a9b5394f692424514979947ac920720cb0ca23985ab293aa5c8e6a38611c704b",
+    "model_card.md": "f2d1235ed1306ff944f619994450257efb70e11c99099864b418a3f3c9d17f72",
+    "oof/current_score_logistic.jsonl": "303f85ad897da6a08e6c31d5a87149ef1ba0ae98f314e4f86adc68b59076d795",
+    "oof/linear_trend_alert.jsonl": "ea3f558aa96f542a5dd59d6ff1357ac4356ce057b56149e09c83a9104d9246f4",
+    "oof/prevalence.jsonl": "bf268bf056f97055e98e88993ab398be6de52c2f72db24298538cd2194e382c9",
+    "oof/snapshot_random_forest.jsonl": "7a10f32455be36c6ae15959e9a187a2261b9261aaec58da98b83332936cd564e",
+    "oof/temporal_decision_tree.jsonl": "38588a9f7ade06a6a17689494a7e61e957917ae35f0f2ea2c7f02b3931c8a098",
+    "oof/temporal_logistic_regression.jsonl": "a7a1e27843dc9e79b9ffedb1f7c5a6a90fb419d2cbc180fad01ec40b83deb173",
+    "oof/temporal_random_forest.jsonl": "f89aafc983efe9fb26e90c959481df7a680d86635b5bbf013fc8adc86790bb6c",
+    "oof/temporal_xgboost.jsonl": "f2e5db39b7cfd3c096894069b4b154902e5dd41ec513c7e31569d18cfbb20dbe",
+    "reload_check.json": "dccb28b3fd96002c8d5b53cc27a8dda6283ae6ee1fd6fa47b24bada7efbf51cf",
+    "run_status.json": "32a4a2723363933a3ccc387d9173009cebf824f5af139fbe7a187ab6d4d1a3b8",
+    "selected_model.joblib": "9f182b27bd2a952a855e3b82e82b946d829cdc9e94199001ae1cbd1bf27d220e",
+    "selected_model.json": "8f67cf946d27291fbf673a58077a25e7280759af2846fb2c47ed3eb0c3123c5d",
+    "selected_model.sha256.json": "34f00e8578974579520b01f2bcc77ffd0e1e1853cb64973c567565ff33001ff4"
+  },
+  "final_evaluation": false,
+  "report_refresh_reason": "Clarify that population composition counts are not all-event exclusion counts; model and metrics unchanged.",
+  "report_refreshed_at": "2026-09-21T09:09:20.704895+00:00",
+  "selected_model": "temporal_logistic_regression",
+  "source_hashes": {
+    "config/forecast_training.json": "3acecae2663812e8b10c0ee39ec6cf672eae2662d6a7d7329cc635eee6c5c677",
+    "core/forecast_features.py": "0e65d172379d790feef612ccabcbef6ae205967dbc5497c902569503cab38274",
+    "core/forecast_pipeline.py": "89333b5e31857564d6efe45ee5012cccee5f7e9c6241a973354526b75a11f442",
+    "core/urgency_reference.py": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4",
+    "docs/forecast_protocol.md": "c3039191eb1c33e412a065e40d212c3151c6742abf87a288767e8949cadfb7ce",
+    "scripts/train_forecast_models.py": "e7d3d8fa82b6d6aeabc33b0ce68128194bf6c3a97c5eb68158037b28e530d274"
+  },
+  "status": "completed"
+}

@@ -1,0 +1,72 @@
+.insurance-workspace { display:grid; grid-template-columns:minmax(240px, 1fr) minmax(0, 2.5fr); align-items:start; gap:1rem; }
+.insurance-details { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; min-width:0; }
+.insurance-details .panel { min-width:0; }
+.insurance-details .table-wrap { max-width:100%; overflow-x:auto; }
+.insurance-queue { display:grid; gap:.55rem; margin-top:1rem; max-height:65vh; overflow:auto; }
+.insurance-queue button { display:grid; gap:.3rem; text-align:left; padding:.75rem; border:1px solid #cbdadf; border-radius:.65rem; color:inherit; background:transparent; cursor:pointer; }
+.insurance-queue button[aria-pressed=true] { background:#e8f4f4; border-color:#278386; }
+.insurance-queue span { font-size:.84rem; overflow-wrap:anywhere; }
+.insurance-history-filters { display:grid; grid-template-columns:minmax(0, 2fr) minmax(105px, 1fr); gap:1rem; max-width:35rem; }
+.insurance-results-table th,.insurance-results-table td { vertical-align:top; }
+.insurance-results-table tbody th { background:transparent; text-transform:none; white-space:normal; }
+.insurance-results-table small { display:block; overflow-wrap:anywhere; }
+.insurance-results-table .selected { background:#e8f4f4; }
+.insurance-results-table td:nth-child(2) { min-width:9rem; }
+.insurance-results-table td:last-child { min-width:7rem; }
+.insurance-results-table button { text-align:left; }
+.insurance-results-table .status { white-space:normal; }
+.insurance-policy-reference .insurance-results-table td { overflow-wrap:normal; }
+.insurance-policy-reference .insurance-results-table td:last-child > div { margin-top:.3rem; }
+.insurance-result-label { display:none; }
+@media(max-width:900px) {
+  .insurance-results-table table,.insurance-results-table tbody { display:block; }
+  .insurance-details .table-wrap.insurance-results-table table { min-width:0; }
+  .insurance-results-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .insurance-results-table tbody tr { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border:1px solid #d0dce1; border-radius:.5rem; margin-bottom:.6rem; }
+  .insurance-results-table tbody th,.insurance-results-table td:nth-child(2),.insurance-results-table td:last-child { grid-column:1/-1; min-width:0; }
+  .insurance-results-table td { max-width:none; padding:.45rem .65rem; }
+  .insurance-result-label { display:block; color:#425d6a; font-size:.75rem; margin-bottom:.2rem; }
+}
+.insurance-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:1rem; }
+.insurance-facts dt { font-size:.8rem; color:#425d6a; }
+.insurance-facts dd { margin:.2rem 0 0; font-weight:600; overflow-wrap:anywhere; }
+.assessment-facts { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 1.5rem; }
+.assessment-facts > div { padding:.65rem 0; border-bottom:1px solid #dce6e8; }
+.assessment-facts dd { white-space:pre-line; font-weight:500; }
+.insurance-primary { padding:1rem; border:1px solid #b9d6d8; border-radius:.65rem; }
+.insurance-primary h3 { margin-top:0; }
+.insurance-form fieldset { border:0; margin:0; padding:0; min-width:0; display:grid; gap:.7rem; }
+.insurance-form textarea { min-height:4rem; resize:vertical; }
+.insurance-form button { justify-self:start; }
+.insurance-check { display:flex; align-items:baseline; gap:.55rem; font-size:.9rem; }
+.insurance-check input { width:auto; }
+.insurance-items,.insurance-item { display:grid; gap:.65rem; }
+.insurance-item { grid-template-columns:repeat(auto-fit,minmax(135px,1fr)); border:1px solid #d0dce1; border-radius:.5rem; padding:.75rem; }
+.insurance-actions { display:flex; flex-wrap:wrap; gap:.6rem; }
+.insurance-more,.insurance-letter { margin-top:.8rem; }
+.insurance-more .insurance-form { margin:.8rem 0; }
+.insurance-timeline { list-style:none; padding:0; margin:0; }
+.insurance-timeline li { padding:.6rem .8rem; border-left:2px solid #abd0d2; overflow-wrap:anywhere; }
+.insurance-timeline li + li { margin-top:.15rem; }
+.insurance-timeline time { color:#425d6a; font-size:.83rem; }
+@media(max-width:800px) {
+  .insurance-workspace { grid-template-columns:minmax(0,1fr); }
+  .insurance-queue { max-height:18rem; }
+  .insurance-details .table-wrap table { min-width:28rem; }
+}
+@media(max-width:600px) {
+  .assessment-facts { grid-template-columns:minmax(0,1fr); }
+  .insurance-details .medical-assessment table { min-width:0; }
+  .medical-assessment th,.medical-assessment td { white-space:normal; padding:.5rem .35rem; vertical-align:top; }
+}
+@media print {
+  body:has(.insurance-print-selected) *:not(.insurance-print-selected, .insurance-print-selected *, :has(.insurance-print-selected)) {
+    display:none !important;
+  }
+  body:has(.insurance-print-selected) :has(.insurance-print-selected) {
+    display:block !important; position:static; margin:0; padding:0; border:0; background:white;
+  }
+  body .insurance-print-selected { display:block; padding:1cm; background:white; font-size:10pt; }
+  .insurance-print-selected * { color:#000; }
+  .insurance-print-selected table { width:100%; min-width:0 !important; }
+}

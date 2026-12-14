@@ -1,0 +1,3115 @@
+{
+  "current_score_logistic": {
+    "episodes": {
+      "alert_episodes": 0,
+      "cooldown_minutes": 30,
+      "detected_events": 0,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.0,
+      "false_alert_episodes": 0,
+      "false_alerts_per_eligible_patient_hour": 0.0,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": null,
+      "missed_events": 161,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.22681018034615982,
+        "sample_sd": 0.04159458764868455
+      },
+      "brier": {
+        "mean": 0.04637046620006555,
+        "sample_sd": 0.0020942327833662106
+      },
+      "log_loss": {
+        "mean": 0.178337049813702,
+        "sample_sd": 0.00881317793934207
+      },
+      "precision": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "recall": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.20053191640604145,
+          "brier": 0.04767960341676846,
+          "calibration_bins": [
+            {
+              "count": 4080,
+              "event_rate": 0.025,
+              "lower": 0.0,
+              "mean_probability": 0.027766876066032436,
+              "upper": 0.1
+            },
+            {
+              "count": 633,
+              "event_rate": 0.08530805687203792,
+              "lower": 0.1,
+              "mean_probability": 0.1193557305214674,
+              "upper": 0.2
+            },
+            {
+              "count": 364,
+              "event_rate": 0.22527472527472528,
+              "lower": 0.2,
+              "mean_probability": 0.2522449927727154,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 151,
+              "event_rate": 0.36423841059602646,
+              "lower": 0.4,
+              "mean_probability": 0.456409996434142,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.010821751836328431,
+          "log_loss": 0.18274569095471585,
+          "missed_positive_windows": 293,
+          "n": 5228,
+          "precision": 0.0,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.20513265890317245,
+          "brier": 0.04747670160176413,
+          "calibration_bins": [
+            {
+              "count": 4466,
+              "event_rate": 0.02843708016121809,
+              "lower": 0.0,
+              "mean_probability": 0.023832550307841024,
+              "upper": 0.1
+            },
+            {
+              "count": 370,
+              "event_rate": 0.13513513513513514,
+              "lower": 0.1,
+              "mean_probability": 0.10641832829321671,
+              "upper": 0.2
+            },
+            {
+              "count": 211,
+              "event_rate": 0.3080568720379147,
+              "lower": 0.2,
+              "mean_probability": 0.22957852962191294,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 141,
+              "event_rate": 0.3546099290780142,
+              "lower": 0.4,
+              "mean_probability": 0.4271410483484159,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.011174800871934235,
+          "log_loss": 0.18407596648362956,
+          "missed_positive_windows": 292,
+          "n": 5188,
+          "precision": 0.0,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.2747659657292656,
+          "brier": 0.04395509358166405,
+          "calibration_bins": [
+            {
+              "count": 4340,
+              "event_rate": 0.023963133640552997,
+              "lower": 0.0,
+              "mean_probability": 0.026316180933073564,
+              "upper": 0.1
+            },
+            {
+              "count": 462,
+              "event_rate": 0.09523809523809523,
+              "lower": 0.1,
+              "mean_probability": 0.10797909969603015,
+              "upper": 0.2
+            },
+            {
+              "count": 230,
+              "event_rate": 0.2826086956521739,
+              "lower": 0.2,
+              "mean_probability": 0.21907084330596535,
+              "upper": 0.3
+            },
+            {
+              "count": 154,
+              "event_rate": 0.487012987012987,
+              "lower": 0.3,
+              "mean_probability": 0.39397669786716755,
+              "upper": 0.4
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.4,
+              "mean_probability": null,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.008684894692863354,
+          "log_loss": 0.16818949200276054,
+          "missed_positive_windows": 288,
+          "n": 5186,
+          "precision": 0.0,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.18734750110824558,
+          "upper": 0.2751022606181141,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.041145657261520474,
+          "upper": 0.05264550173332521,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": null,
+          "upper": null,
+          "valid_replicates": 0
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.22762739333452828,
+      "brier": 0.046374132155321594,
+      "calibration_bins": [
+        {
+          "count": 12886,
+          "event_rate": 0.02584199906875679,
+          "lower": 0.0,
+          "mean_probability": 0.02591473298725513,
+          "upper": 0.1
+        },
+        {
+          "count": 1465,
+          "event_rate": 0.10102389078498293,
+          "lower": 0.1,
+          "mean_probability": 0.112500548087471,
+          "upper": 0.2
+        },
+        {
+          "count": 805,
+          "event_rate": 0.26335403726708073,
+          "lower": 0.2,
+          "mean_probability": 0.2368255168693964,
+          "upper": 0.3
+        },
+        {
+          "count": 154,
+          "event_rate": 0.487012987012987,
+          "lower": 0.3,
+          "mean_probability": 0.39397669786716755,
+          "upper": 0.4
+        },
+        {
+          "count": 292,
+          "event_rate": 0.3595890410958904,
+          "lower": 0.4,
+          "mean_probability": 0.44227670300918515,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.5,
+          "mean_probability": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.6,
+          "mean_probability": null,
+          "upper": 0.7
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.7,
+          "mean_probability": null,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.8,
+          "mean_probability": null,
+          "upper": 0.9
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.9,
+          "mean_probability": null,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.004972336684347442,
+      "log_loss": 0.17834965337486477,
+      "missed_positive_windows": 873,
+      "n": 15602,
+      "precision": 0.0,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.0,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "linear_trend_alert": {
+    "episodes": {
+      "alert_episodes": 309,
+      "cooldown_minutes": 30,
+      "detected_events": 75,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.4658385093167702,
+      "false_alert_episodes": 234,
+      "false_alerts_per_eligible_patient_hour": 0.1799769260351237,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 10.0,
+      "missed_events": 86,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.12278534402839512,
+        "sample_sd": 0.03067610402568835
+      },
+      "brier": null,
+      "log_loss": null,
+      "precision": {
+        "mean": 0.3236738070075369,
+        "sample_sd": 0.09053670449339699
+      },
+      "recall": {
+        "mean": 0.24189831048496716,
+        "sample_sd": 0.03484414767264222
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.09158706173197986,
+          "brier": null,
+          "calibration_bins": [],
+          "ece_10_bins": null,
+          "log_loss": null,
+          "missed_positive_windows": 232,
+          "n": 5228,
+          "precision": 0.22676579925650558,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.20819112627986347,
+          "score_kind": "binary_alert",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.12385782883352986,
+          "brier": null,
+          "calibration_bins": [],
+          "ece_10_bins": null,
+          "log_loss": null,
+          "missed_positive_windows": 222,
+          "n": 5188,
+          "precision": 0.33816425120772947,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.23972602739726026,
+          "score_kind": "binary_alert",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.15291114151967564,
+          "brier": null,
+          "calibration_bins": [],
+          "ece_10_bins": null,
+          "log_loss": null,
+          "missed_positive_windows": 208,
+          "n": 5186,
+          "precision": 0.40609137055837563,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.2777777777777778,
+          "score_kind": "binary_alert",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.09450772134275506,
+          "upper": 0.14272377169148617,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.4062157721796276,
+          "upper": 0.5365634202203075,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.15240398081453516,
+          "upper": 0.2051740114763119,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 10.0,
+          "upper": 15.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.11820714269939517,
+      "brier": null,
+      "calibration_bins": [],
+      "ece_10_bins": null,
+      "log_loss": null,
+      "missed_positive_windows": 662,
+      "n": 15602,
+      "precision": 0.3135215453194651,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.24169530355097366,
+      "score_kind": "binary_alert",
+      "threshold": 0.5
+    }
+  },
+  "prevalence": {
+    "episodes": {
+      "alert_episodes": 0,
+      "cooldown_minutes": 30,
+      "detected_events": 0,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.0,
+      "false_alert_episodes": 0,
+      "false_alerts_per_eligible_patient_hour": 0.0,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": null,
+      "missed_events": 161,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.0559540794913466,
+        "sample_sd": 0.0003828716427067647
+      },
+      "brier": {
+        "mean": 0.052823342100244745,
+        "sample_sd": 0.00033996385314306296
+      },
+      "log_loss": {
+        "mean": 0.21568789897244847,
+        "sample_sd": 0.001081281397880217
+      },
+      "precision": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "recall": {
+        "mean": 0.0,
+        "sample_sd": 0.0
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.056044376434583015,
+          "brier": 0.052903422630533437,
+          "calibration_bins": [
+            {
+              "count": 5228,
+              "event_rate": 0.056044376434583015,
+              "lower": 0.0,
+              "mean_probability": 0.05590900327742432,
+              "upper": 0.1
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.1,
+              "mean_probability": null,
+              "upper": 0.2
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.2,
+              "mean_probability": null,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.4,
+              "mean_probability": null,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.0001353731571586969,
+          "log_loss": 0.2159419917224353,
+          "missed_positive_windows": 293,
+          "n": 5228,
+          "precision": 0.0,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.05628373168851195,
+          "brier": 0.05311611672801445,
+          "calibration_bins": [
+            {
+              "count": 5188,
+              "event_rate": 0.05628373168851195,
+              "lower": 0.0,
+              "mean_probability": 0.055790282312271934,
+              "upper": 0.1
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.1,
+              "mean_probability": null,
+              "upper": 0.2
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.2,
+              "mean_probability": null,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.4,
+              "mean_probability": null,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.0004934493762400183,
+          "log_loss": 0.21661950604273583,
+          "missed_positive_windows": 292,
+          "n": 5188,
+          "precision": 0.0,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.05553413035094485,
+          "brier": 0.052450486942186354,
+          "calibration_bins": [
+            {
+              "count": 5186,
+              "event_rate": 0.05553413035094485,
+              "lower": 0.0,
+              "mean_probability": 0.05616359447004608,
+              "upper": 0.1
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.1,
+              "mean_probability": null,
+              "upper": 0.2
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.2,
+              "mean_probability": null,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.4,
+              "mean_probability": null,
+              "upper": 0.5
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.5,
+              "mean_probability": null,
+              "upper": 0.6
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.6,
+              "mean_probability": null,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.0006294641191012321,
+          "log_loss": 0.21450219915217425,
+          "missed_positive_windows": 288,
+          "n": 5186,
+          "precision": 0.0,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.0,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.047617130182681884,
+          "upper": 0.06498791832431787,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.046273986074451816,
+          "upper": 0.05921672338066078,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.0,
+          "upper": 0.0,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": null,
+          "upper": null,
+          "valid_replicates": 0
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.0557606606958469,
+      "brier": 0.05282359520443188,
+      "calibration_bins": [
+        {
+          "count": 15602,
+          "event_rate": 0.05595436482502243,
+          "lower": 0.0,
+          "mean_probability": 0.05595415040969748,
+          "upper": 0.1
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.1,
+          "mean_probability": null,
+          "upper": 0.2
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.2,
+          "mean_probability": null,
+          "upper": 0.3
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.3,
+          "mean_probability": null,
+          "upper": 0.4
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.4,
+          "mean_probability": null,
+          "upper": 0.5
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.5,
+          "mean_probability": null,
+          "upper": 0.6
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.6,
+          "mean_probability": null,
+          "upper": 0.7
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.7,
+          "mean_probability": null,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.8,
+          "mean_probability": null,
+          "upper": 0.9
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.9,
+          "mean_probability": null,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 2.1441532495336535e-07,
+      "log_loss": 0.2156887024021139,
+      "missed_positive_windows": 873,
+      "n": 15602,
+      "precision": 0.0,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.0,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "snapshot_random_forest": {
+    "episodes": {
+      "alert_episodes": 46,
+      "cooldown_minutes": 30,
+      "detected_events": 28,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.17391304347826086,
+      "false_alert_episodes": 18,
+      "false_alerts_per_eligible_patient_hour": 0.013844378925778746,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 10.0,
+      "missed_events": 133,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.32267809495119604,
+        "sample_sd": 0.02200873039961785
+      },
+      "brier": {
+        "mean": 0.044350649936225194,
+        "sample_sd": 0.0011584513609091808
+      },
+      "log_loss": {
+        "mean": 0.17112127944669062,
+        "sample_sd": 0.0067188609569460486
+      },
+      "precision": {
+        "mean": 0.5904580455664047,
+        "sample_sd": 0.18523553547187516
+      },
+      "recall": {
+        "mean": 0.05147024128013187,
+        "sample_sd": 0.013326269503904939
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.2998146848671446,
+          "brier": 0.04551959159055203,
+          "calibration_bins": [
+            {
+              "count": 4394,
+              "event_rate": 0.02594446973145198,
+              "lower": 0.0,
+              "mean_probability": 0.032158237242286156,
+              "upper": 0.1
+            },
+            {
+              "count": 395,
+              "event_rate": 0.1189873417721519,
+              "lower": 0.1,
+              "mean_probability": 0.14185662440396915,
+              "upper": 0.2
+            },
+            {
+              "count": 195,
+              "event_rate": 0.21025641025641026,
+              "lower": 0.2,
+              "mean_probability": 0.24403465147296446,
+              "upper": 0.3
+            },
+            {
+              "count": 129,
+              "event_rate": 0.27906976744186046,
+              "lower": 0.3,
+              "mean_probability": 0.349766419383288,
+              "upper": 0.4
+            },
+            {
+              "count": 81,
+              "event_rate": 0.4444444444444444,
+              "lower": 0.4,
+              "mean_probability": 0.44195581665525935,
+              "upper": 0.5
+            },
+            {
+              "count": 24,
+              "event_rate": 0.5416666666666666,
+              "lower": 0.5,
+              "mean_probability": 0.5417782670342713,
+              "upper": 0.6
+            },
+            {
+              "count": 10,
+              "event_rate": 0.6,
+              "lower": 0.6,
+              "mean_probability": 0.6230467967089262,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.01003787518107903,
+          "log_loss": 0.17495214598087375,
+          "missed_positive_windows": 274,
+          "n": 5228,
+          "precision": 0.5588235294117647,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.06484641638225255,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.3437187839821476,
+          "brier": 0.044329376332223495,
+          "calibration_bins": [
+            {
+              "count": 4573,
+              "event_rate": 0.02930242729061885,
+              "lower": 0.0,
+              "mean_probability": 0.02674730694756595,
+              "upper": 0.1
+            },
+            {
+              "count": 313,
+              "event_rate": 0.10862619808306709,
+              "lower": 0.1,
+              "mean_probability": 0.1391242869230466,
+              "upper": 0.2
+            },
+            {
+              "count": 144,
+              "event_rate": 0.3055555555555556,
+              "lower": 0.2,
+              "mean_probability": 0.248189014306422,
+              "upper": 0.3
+            },
+            {
+              "count": 79,
+              "event_rate": 0.43037974683544306,
+              "lower": 0.3,
+              "mean_probability": 0.34967593804536734,
+              "upper": 0.4
+            },
+            {
+              "count": 60,
+              "event_rate": 0.5166666666666667,
+              "lower": 0.4,
+              "mean_probability": 0.44282321639224226,
+              "upper": 0.5
+            },
+            {
+              "count": 17,
+              "event_rate": 0.7647058823529411,
+              "lower": 0.5,
+              "mean_probability": 0.5424518546410777,
+              "upper": 0.6
+            },
+            {
+              "count": 2,
+              "event_rate": 1.0,
+              "lower": 0.6,
+              "mean_probability": 0.6291096782822236,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.008638696241516655,
+          "log_loss": 0.17504848588753333,
+          "missed_positive_windows": 277,
+          "n": 5188,
+          "precision": 0.7894736842105263,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.05136986301369863,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.324500816004296,
+          "brier": 0.04320298188590006,
+          "calibration_bins": [
+            {
+              "count": 4624,
+              "event_rate": 0.025951557093425604,
+              "lower": 0.0,
+              "mean_probability": 0.029229411466220642,
+              "upper": 0.1
+            },
+            {
+              "count": 235,
+              "event_rate": 0.16595744680851063,
+              "lower": 0.1,
+              "mean_probability": 0.14130378824916073,
+              "upper": 0.2
+            },
+            {
+              "count": 135,
+              "event_rate": 0.3037037037037037,
+              "lower": 0.2,
+              "mean_probability": 0.24684414972193566,
+              "upper": 0.3
+            },
+            {
+              "count": 91,
+              "event_rate": 0.3956043956043956,
+              "lower": 0.3,
+              "mean_probability": 0.34871149634642173,
+              "upper": 0.4
+            },
+            {
+              "count": 75,
+              "event_rate": 0.5466666666666666,
+              "lower": 0.4,
+              "mean_probability": 0.4494372250285165,
+              "upper": 0.5
+            },
+            {
+              "count": 21,
+              "event_rate": 0.42857142857142855,
+              "lower": 0.5,
+              "mean_probability": 0.5408877684659652,
+              "upper": 0.6
+            },
+            {
+              "count": 4,
+              "event_rate": 0.25,
+              "lower": 0.6,
+              "mean_probability": 0.6373482805765017,
+              "upper": 0.7
+            },
+            {
+              "count": 1,
+              "event_rate": 1.0,
+              "lower": 0.7,
+              "mean_probability": 0.7041058607673226,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.008559552742663132,
+          "log_loss": 0.16336320647166472,
+          "missed_positive_windows": 277,
+          "n": 5186,
+          "precision": 0.4230769230769231,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.03819444444444445,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.2590223874747599,
+          "upper": 0.3718569826190703,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.03964359172713194,
+          "upper": 0.050101441652557935,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.11676948051948052,
+          "upper": 0.23100266785237883,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.006971446904074431,
+          "upper": 0.020045713406730063,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 8.6875,
+          "upper": 15.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.3138692094184879,
+      "brier": 0.04435379395636836,
+      "calibration_bins": [
+        {
+          "count": 13591,
+          "event_rate": 0.02707674196159223,
+          "lower": 0.0,
+          "mean_probability": 0.029341146915872907,
+          "upper": 0.1
+        },
+        {
+          "count": 943,
+          "event_rate": 0.12725344644750794,
+          "lower": 0.1,
+          "mean_probability": 0.1408119392206089,
+          "upper": 0.2
+        },
+        {
+          "count": 474,
+          "event_rate": 0.26582278481012656,
+          "lower": 0.2,
+          "mean_probability": 0.2460969099363168,
+          "upper": 0.3
+        },
+        {
+          "count": 299,
+          "event_rate": 0.35451505016722407,
+          "lower": 0.3,
+          "mean_probability": 0.3494214494098747,
+          "upper": 0.4
+        },
+        {
+          "count": 216,
+          "event_rate": 0.5,
+          "lower": 0.4,
+          "mean_probability": 0.4447944722673578,
+          "upper": 0.5
+        },
+        {
+          "count": 62,
+          "event_rate": 0.5645161290322581,
+          "lower": 0.5,
+          "mean_probability": 0.5416613399275177,
+          "upper": 0.6
+        },
+        {
+          "count": 16,
+          "event_rate": 0.5625,
+          "lower": 0.6,
+          "mean_probability": 0.6273800278724821,
+          "upper": 0.7
+        },
+        {
+          "count": 1,
+          "event_rate": 1.0,
+          "lower": 0.7,
+          "mean_probability": 0.7041058607673226,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.8,
+          "mean_probability": null,
+          "upper": 0.9
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.9,
+          "mean_probability": null,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.004429534882401818,
+      "log_loss": 0.17113209541947086,
+      "missed_positive_windows": 828,
+      "n": 15602,
+      "precision": 0.569620253164557,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.05154639175257732,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "temporal_decision_tree": {
+    "episodes": {
+      "alert_episodes": 161,
+      "cooldown_minutes": 30,
+      "detected_events": 59,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.36645962732919257,
+      "false_alert_episodes": 102,
+      "false_alerts_per_eligible_patient_hour": 0.0784514805794129,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 10.0,
+      "missed_events": 102,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.2190937653909607,
+        "sample_sd": 0.042159443651718274
+      },
+      "brier": {
+        "mean": 0.05099933653947491,
+        "sample_sd": 0.004601217102169108
+      },
+      "log_loss": {
+        "mean": 0.2542191838303209,
+        "sample_sd": 0.0110293829881375
+      },
+      "precision": {
+        "mean": 0.37458247017070545,
+        "sample_sd": 0.08392005166997836
+      },
+      "recall": {
+        "mean": 0.18015799268575228,
+        "sample_sd": 0.052526790635587364
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.19489539823164073,
+          "brier": 0.05544181235851604,
+          "calibration_bins": [
+            {
+              "count": 4558,
+              "event_rate": 0.03422553751645459,
+              "lower": 0.0,
+              "mean_probability": 0.03161792758150576,
+              "upper": 0.1
+            },
+            {
+              "count": 230,
+              "event_rate": 0.14347826086956522,
+              "lower": 0.1,
+              "mean_probability": 0.16029199123752272,
+              "upper": 0.2
+            },
+            {
+              "count": 18,
+              "event_rate": 0.05555555555555555,
+              "lower": 0.2,
+              "mean_probability": 0.20000000000000004,
+              "upper": 0.3
+            },
+            {
+              "count": 146,
+              "event_rate": 0.10273972602739725,
+              "lower": 0.3,
+              "mean_probability": 0.3314030718140308,
+              "upper": 0.4
+            },
+            {
+              "count": 140,
+              "event_rate": 0.3357142857142857,
+              "lower": 0.4,
+              "mean_probability": 0.45491672325911453,
+              "upper": 0.5
+            },
+            {
+              "count": 49,
+              "event_rate": 0.30612244897959184,
+              "lower": 0.5,
+              "mean_probability": 0.5700537056928034,
+              "upper": 0.6
+            },
+            {
+              "count": 19,
+              "event_rate": 0.21052631578947367,
+              "lower": 0.6,
+              "mean_probability": 0.6466165413533833,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 36,
+              "event_rate": 0.3055555555555556,
+              "lower": 0.8,
+              "mean_probability": 0.8461538461538463,
+              "upper": 0.9
+            },
+            {
+              "count": 32,
+              "event_rate": 0.34375,
+              "lower": 0.9,
+              "mean_probability": 0.947265625,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.024563545932565347,
+          "log_loss": 0.25771028224389303,
+          "missed_positive_windows": 252,
+          "n": 5228,
+          "precision": 0.3014705882352941,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.13993174061433447,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.19461087741720168,
+          "brier": 0.05130188651113999,
+          "calibration_bins": [
+            {
+              "count": 4511,
+              "event_rate": 0.033917091553979165,
+              "lower": 0.0,
+              "mean_probability": 0.022712983603606445,
+              "upper": 0.1
+            },
+            {
+              "count": 403,
+              "event_rate": 0.10421836228287841,
+              "lower": 0.1,
+              "mean_probability": 0.13771909094489737,
+              "upper": 0.2
+            },
+            {
+              "count": 108,
+              "event_rate": 0.3333333333333333,
+              "lower": 0.2,
+              "mean_probability": 0.27301346801346815,
+              "upper": 0.3
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.3,
+              "mean_probability": null,
+              "upper": 0.4
+            },
+            {
+              "count": 34,
+              "event_rate": 0.4117647058823529,
+              "lower": 0.4,
+              "mean_probability": 0.45581771170006463,
+              "upper": 0.5
+            },
+            {
+              "count": 47,
+              "event_rate": 0.2765957446808511,
+              "lower": 0.5,
+              "mean_probability": 0.5501113132935521,
+              "upper": 0.6
+            },
+            {
+              "count": 58,
+              "event_rate": 0.43103448275862066,
+              "lower": 0.6,
+              "mean_probability": 0.6598633115874494,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 27,
+              "event_rate": 0.3333333333333333,
+              "lower": 0.9,
+              "mean_probability": 0.9583333333333331,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.022177558994630225,
+          "log_loss": 0.24186672824141367,
+          "missed_positive_windows": 245,
+          "n": 5188,
+          "precision": 0.3560606060606061,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.16095890410958905,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.2677750205240397,
+          "brier": 0.046254310748768686,
+          "calibration_bins": [
+            {
+              "count": 4629,
+              "event_rate": 0.0293799956794124,
+              "lower": 0.0,
+              "mean_probability": 0.02297682520380943,
+              "upper": 0.1
+            },
+            {
+              "count": 252,
+              "event_rate": 0.1626984126984127,
+              "lower": 0.1,
+              "mean_probability": 0.12408941862007583,
+              "upper": 0.2
+            },
+            {
+              "count": 94,
+              "event_rate": 0.11702127659574468,
+              "lower": 0.2,
+              "mean_probability": 0.22448542471531138,
+              "upper": 0.3
+            },
+            {
+              "count": 63,
+              "event_rate": 0.49206349206349204,
+              "lower": 0.3,
+              "mean_probability": 0.32998755057578594,
+              "upper": 0.4
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.4,
+              "mean_probability": null,
+              "upper": 0.5
+            },
+            {
+              "count": 76,
+              "event_rate": 0.4342105263157895,
+              "lower": 0.5,
+              "mean_probability": 0.5456645646373999,
+              "upper": 0.6
+            },
+            {
+              "count": 14,
+              "event_rate": 0.5,
+              "lower": 0.6,
+              "mean_probability": 0.6363636363636365,
+              "upper": 0.7
+            },
+            {
+              "count": 30,
+              "event_rate": 0.4666666666666667,
+              "lower": 0.7,
+              "mean_probability": 0.7479999999999998,
+              "upper": 0.8
+            },
+            {
+              "count": 7,
+              "event_rate": 0.5714285714285714,
+              "lower": 0.8,
+              "mean_probability": 0.8095238095238094,
+              "upper": 0.9
+            },
+            {
+              "count": 21,
+              "event_rate": 0.5238095238095238,
+              "lower": 0.9,
+              "mean_probability": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.017386891894421858,
+          "log_loss": 0.263080541005656,
+          "missed_positive_windows": 219,
+          "n": 5186,
+          "precision": 0.46621621621621623,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.23958333333333334,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.18532369151838832,
+          "upper": 0.2604581072413885,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.0459162329359302,
+          "upper": 0.05834619971919713,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.2976895684960201,
+          "upper": 0.43209876543209874,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.06371965709155047,
+          "upper": 0.09243768865097776,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 10.0,
+          "upper": 10.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.22041661599872825,
+      "brier": 0.05101133430157868,
+      "calibration_bins": [
+        {
+          "count": 13698,
+          "event_rate": 0.032486494378741425,
+          "lower": 0.0,
+          "mean_probability": 0.025765258199796012,
+          "upper": 0.1
+        },
+        {
+          "count": 885,
+          "event_rate": 0.1310734463276836,
+          "lower": 0.1,
+          "mean_probability": 0.1397045029691333,
+          "upper": 0.2
+        },
+        {
+          "count": 220,
+          "event_rate": 0.21818181818181817,
+          "lower": 0.2,
+          "mean_probability": 0.24630492940315368,
+          "upper": 0.3
+        },
+        {
+          "count": 209,
+          "event_rate": 0.22009569377990432,
+          "lower": 0.3,
+          "mean_probability": 0.33097638359388987,
+          "upper": 0.4
+        },
+        {
+          "count": 174,
+          "event_rate": 0.3505747126436782,
+          "lower": 0.4,
+          "mean_probability": 0.4550927784717139,
+          "upper": 0.5
+        },
+        {
+          "count": 172,
+          "event_rate": 0.3546511627906977,
+          "lower": 0.5,
+          "mean_probability": 0.553827733815039,
+          "upper": 0.6
+        },
+        {
+          "count": 91,
+          "event_rate": 0.3956043956043956,
+          "lower": 0.6,
+          "mean_probability": 0.653482167767882,
+          "upper": 0.7
+        },
+        {
+          "count": 30,
+          "event_rate": 0.4666666666666667,
+          "lower": 0.7,
+          "mean_probability": 0.7479999999999998,
+          "upper": 0.8
+        },
+        {
+          "count": 43,
+          "event_rate": 0.3488372093023256,
+          "lower": 0.8,
+          "mean_probability": 0.8401908169350029,
+          "upper": 0.9
+        },
+        {
+          "count": 80,
+          "event_rate": 0.3875,
+          "lower": 0.9,
+          "mean_probability": 0.96484375,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.01799347667042952,
+      "log_loss": 0.254226998291428,
+      "missed_positive_windows": 716,
+      "n": 15602,
+      "precision": 0.37740384615384615,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.17983963344788087,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "temporal_logistic_regression": {
+    "episodes": {
+      "alert_episodes": 55,
+      "cooldown_minutes": 30,
+      "detected_events": 29,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.18012422360248448,
+      "false_alert_episodes": 26,
+      "false_alerts_per_eligible_patient_hour": 0.019997436226124855,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 15.0,
+      "missed_events": 132,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.3591586261088371,
+        "sample_sd": 0.02541021932174195
+      },
+      "brier": {
+        "mean": 0.043023323595886925,
+        "sample_sd": 0.0017216025864339444
+      },
+      "log_loss": {
+        "mean": 0.1664267388361017,
+        "sample_sd": 0.009009607881551245
+      },
+      "precision": {
+        "mean": 0.5817307692307693,
+        "sample_sd": 0.02327858821527874
+      },
+      "recall": {
+        "mean": 0.08253858637963786,
+        "sample_sd": 0.029971063887843184
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.3654246706719838,
+          "brier": 0.04352362072187349,
+          "calibration_bins": [
+            {
+              "count": 4162,
+              "event_rate": 0.01874098990869774,
+              "lower": 0.0,
+              "mean_probability": 0.02667662977525268,
+              "upper": 0.1
+            },
+            {
+              "count": 604,
+              "event_rate": 0.10927152317880795,
+              "lower": 0.1,
+              "mean_probability": 0.1433287385041855,
+              "upper": 0.2
+            },
+            {
+              "count": 236,
+              "event_rate": 0.2033898305084746,
+              "lower": 0.2,
+              "mean_probability": 0.245089000818612,
+              "upper": 0.3
+            },
+            {
+              "count": 118,
+              "event_rate": 0.3559322033898305,
+              "lower": 0.3,
+              "mean_probability": 0.34796850259359347,
+              "upper": 0.4
+            },
+            {
+              "count": 60,
+              "event_rate": 0.5,
+              "lower": 0.4,
+              "mean_probability": 0.4408921543598483,
+              "upper": 0.5
+            },
+            {
+              "count": 33,
+              "event_rate": 0.48484848484848486,
+              "lower": 0.5,
+              "mean_probability": 0.5400072180741718,
+              "upper": 0.6
+            },
+            {
+              "count": 11,
+              "event_rate": 0.8181818181818182,
+              "lower": 0.6,
+              "mean_probability": 0.6469861069050968,
+              "upper": 0.7
+            },
+            {
+              "count": 4,
+              "event_rate": 1.0,
+              "lower": 0.7,
+              "mean_probability": 0.7410972606599554,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.013899174595359408,
+          "log_loss": 0.16770027985437136,
+          "missed_positive_windows": 264,
+          "n": 5228,
+          "precision": 0.6041666666666666,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.09897610921501707,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.33120158803351024,
+          "brier": 0.04443936606483243,
+          "calibration_bins": [
+            {
+              "count": 4513,
+              "event_rate": 0.027254597828495458,
+              "lower": 0.0,
+              "mean_probability": 0.0218438032098399,
+              "upper": 0.1
+            },
+            {
+              "count": 363,
+              "event_rate": 0.1184573002754821,
+              "lower": 0.1,
+              "mean_probability": 0.1405183919596818,
+              "upper": 0.2
+            },
+            {
+              "count": 154,
+              "event_rate": 0.33116883116883117,
+              "lower": 0.2,
+              "mean_probability": 0.2458995553888431,
+              "upper": 0.3
+            },
+            {
+              "count": 93,
+              "event_rate": 0.3763440860215054,
+              "lower": 0.3,
+              "mean_probability": 0.343227689898084,
+              "upper": 0.4
+            },
+            {
+              "count": 41,
+              "event_rate": 0.6341463414634146,
+              "lower": 0.4,
+              "mean_probability": 0.44999573859964653,
+              "upper": 0.5
+            },
+            {
+              "count": 18,
+              "event_rate": 0.5555555555555556,
+              "lower": 0.5,
+              "mean_probability": 0.5494343378435517,
+              "upper": 0.6
+            },
+            {
+              "count": 6,
+              "event_rate": 0.6666666666666666,
+              "lower": 0.6,
+              "mean_probability": 0.6181208200676687,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.010907867660134529,
+          "log_loss": 0.17473181400531534,
+          "missed_positive_windows": 278,
+          "n": 5188,
+          "precision": 0.5833333333333334,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.04794520547945205,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.3808496196210172,
+          "brier": 0.04110698400095486,
+          "calibration_bins": [
+            {
+              "count": 4453,
+              "event_rate": 0.022007635302043565,
+              "lower": 0.0,
+              "mean_probability": 0.022187755245955867,
+              "upper": 0.1
+            },
+            {
+              "count": 371,
+              "event_rate": 0.10512129380053908,
+              "lower": 0.1,
+              "mean_probability": 0.14107963680469698,
+              "upper": 0.2
+            },
+            {
+              "count": 161,
+              "event_rate": 0.2360248447204969,
+              "lower": 0.2,
+              "mean_probability": 0.24650526644374746,
+              "upper": 0.3
+            },
+            {
+              "count": 87,
+              "event_rate": 0.5057471264367817,
+              "lower": 0.3,
+              "mean_probability": 0.3429780097549071,
+              "upper": 0.4
+            },
+            {
+              "count": 62,
+              "event_rate": 0.6451612903225806,
+              "lower": 0.4,
+              "mean_probability": 0.4483045016916034,
+              "upper": 0.5
+            },
+            {
+              "count": 38,
+              "event_rate": 0.631578947368421,
+              "lower": 0.5,
+              "mean_probability": 0.5476958691453907,
+              "upper": 0.6
+            },
+            {
+              "count": 11,
+              "event_rate": 0.36363636363636365,
+              "lower": 0.6,
+              "mean_probability": 0.6543037922946086,
+              "upper": 0.7
+            },
+            {
+              "count": 2,
+              "event_rate": 0.5,
+              "lower": 0.7,
+              "mean_probability": 0.7432957760966368,
+              "upper": 0.8
+            },
+            {
+              "count": 1,
+              "event_rate": 0.0,
+              "lower": 0.8,
+              "mean_probability": 0.8024334708292756,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.009616260127151846,
+          "log_loss": 0.15684812264861844,
+          "missed_positive_windows": 259,
+          "n": 5186,
+          "precision": 0.5576923076923077,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.10069444444444445,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.2884707504657002,
+          "upper": 0.41703934097838524,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.03856041412630125,
+          "upper": 0.04877443799382295,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.12850975975975976,
+          "upper": 0.2393265895953756,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.013150545672781913,
+          "upper": 0.03025273782531995,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 10.0,
+          "upper": 15.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.3536123021793241,
+      "brier": 0.04302485189765781,
+      "calibration_bins": [
+        {
+          "count": 13128,
+          "event_rate": 0.022775746496039,
+          "lower": 0.0,
+          "mean_probability": 0.023492633388242732,
+          "upper": 0.1
+        },
+        {
+          "count": 1338,
+          "event_rate": 0.11061285500747384,
+          "lower": 0.1,
+          "mean_probability": 0.1419426603829859,
+          "upper": 0.2
+        },
+        {
+          "count": 551,
+          "event_rate": 0.24863883847549909,
+          "lower": 0.2,
+          "mean_probability": 0.2457293713621009,
+          "upper": 0.3
+        },
+        {
+          "count": 298,
+          "event_rate": 0.40604026845637586,
+          "lower": 0.3,
+          "mean_probability": 0.34503203125920384,
+          "upper": 0.4
+        },
+        {
+          "count": 163,
+          "event_rate": 0.588957055214724,
+          "lower": 0.4,
+          "mean_probability": 0.4460014334297903,
+          "upper": 0.5
+        },
+        {
+          "count": 89,
+          "event_rate": 0.5617977528089888,
+          "lower": 0.5,
+          "mean_probability": 0.5451966214062524,
+          "upper": 0.6
+        },
+        {
+          "count": 28,
+          "event_rate": 0.6071428571428571,
+          "lower": 0.6,
+          "mean_probability": 0.6436754932715276,
+          "upper": 0.7
+        },
+        {
+          "count": 6,
+          "event_rate": 0.8333333333333334,
+          "lower": 0.7,
+          "mean_probability": 0.7418300991388492,
+          "upper": 0.8
+        },
+        {
+          "count": 1,
+          "event_rate": 0.0,
+          "lower": 0.8,
+          "mean_probability": 0.8024334708292756,
+          "upper": 0.9
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.9,
+          "mean_probability": null,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.006298408890585313,
+      "log_loss": 0.16643123177759037,
+      "missed_positive_windows": 801,
+      "n": 15602,
+      "precision": 0.5806451612903226,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.08247422680412371,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "temporal_random_forest": {
+    "episodes": {
+      "alert_episodes": 53,
+      "cooldown_minutes": 30,
+      "detected_events": 31,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.19254658385093168,
+      "false_alert_episodes": 22,
+      "false_alerts_per_eligible_patient_hour": 0.0169209075759518,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 10.0,
+      "missed_events": 130,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.33652995540674535,
+        "sample_sd": 0.04560162948430174
+      },
+      "brier": {
+        "mean": 0.043676659239778225,
+        "sample_sd": 0.0018699096090458373
+      },
+      "log_loss": {
+        "mean": 0.16867833279341138,
+        "sample_sd": 0.009906297370264529
+      },
+      "precision": {
+        "mean": 0.5947712418300654,
+        "sample_sd": 0.08565583282405984
+      },
+      "recall": {
+        "mean": 0.08019179121147423,
+        "sample_sd": 0.007234294393676326
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.303301803253222,
+          "brier": 0.04495445444875945,
+          "calibration_bins": [
+            {
+              "count": 4288,
+              "event_rate": 0.02332089552238806,
+              "lower": 0.0,
+              "mean_probability": 0.03138515230485193,
+              "upper": 0.1
+            },
+            {
+              "count": 466,
+              "event_rate": 0.09871244635193133,
+              "lower": 0.1,
+              "mean_probability": 0.1426168589370394,
+              "upper": 0.2
+            },
+            {
+              "count": 208,
+              "event_rate": 0.1875,
+              "lower": 0.2,
+              "mean_probability": 0.2497368927575893,
+              "upper": 0.3
+            },
+            {
+              "count": 141,
+              "event_rate": 0.3049645390070922,
+              "lower": 0.3,
+              "mean_probability": 0.3447080482589032,
+              "upper": 0.4
+            },
+            {
+              "count": 75,
+              "event_rate": 0.5333333333333333,
+              "lower": 0.4,
+              "mean_probability": 0.445761830626657,
+              "upper": 0.5
+            },
+            {
+              "count": 35,
+              "event_rate": 0.5428571428571428,
+              "lower": 0.5,
+              "mean_probability": 0.5363140019104186,
+              "upper": 0.6
+            },
+            {
+              "count": 14,
+              "event_rate": 0.42857142857142855,
+              "lower": 0.6,
+              "mean_probability": 0.6297756285109449,
+              "upper": 0.7
+            },
+            {
+              "count": 1,
+              "event_rate": 0.0,
+              "lower": 0.7,
+              "mean_probability": 0.7163170724336637,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.01605167298272233,
+          "log_loss": 0.17304487166883903,
+          "missed_positive_windows": 268,
+          "n": 5228,
+          "precision": 0.5,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.08532423208191127,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.31776853092209795,
+          "brier": 0.04454507430986128,
+          "calibration_bins": [
+            {
+              "count": 4544,
+              "event_rate": 0.02992957746478873,
+              "lower": 0.0,
+              "mean_probability": 0.025651536657725613,
+              "upper": 0.1
+            },
+            {
+              "count": 303,
+              "event_rate": 0.0891089108910891,
+              "lower": 0.1,
+              "mean_probability": 0.1385655541277068,
+              "upper": 0.2
+            },
+            {
+              "count": 162,
+              "event_rate": 0.25308641975308643,
+              "lower": 0.2,
+              "mean_probability": 0.24660465418589106,
+              "upper": 0.3
+            },
+            {
+              "count": 91,
+              "event_rate": 0.3626373626373626,
+              "lower": 0.3,
+              "mean_probability": 0.34902045864132164,
+              "upper": 0.4
+            },
+            {
+              "count": 54,
+              "event_rate": 0.6296296296296297,
+              "lower": 0.4,
+              "mean_probability": 0.4540417836369875,
+              "upper": 0.5
+            },
+            {
+              "count": 26,
+              "event_rate": 0.6923076923076923,
+              "lower": 0.5,
+              "mean_probability": 0.5371357164186267,
+              "upper": 0.6
+            },
+            {
+              "count": 8,
+              "event_rate": 0.375,
+              "lower": 0.6,
+              "mean_probability": 0.6288662069154531,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.010073459777478286,
+          "log_loss": 0.17565119415834252,
+          "missed_positive_windows": 271,
+          "n": 5188,
+          "precision": 0.6176470588235294,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.07191780821917808,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.3885195320449163,
+          "brier": 0.041530448960713943,
+          "calibration_bins": [
+            {
+              "count": 4588,
+              "event_rate": 0.023757628596338273,
+              "lower": 0.0,
+              "mean_probability": 0.02785245287313137,
+              "upper": 0.1
+            },
+            {
+              "count": 270,
+              "event_rate": 0.14444444444444443,
+              "lower": 0.1,
+              "mean_probability": 0.14361681288895423,
+              "upper": 0.2
+            },
+            {
+              "count": 122,
+              "event_rate": 0.30327868852459017,
+              "lower": 0.2,
+              "mean_probability": 0.24801831535037502,
+              "upper": 0.3
+            },
+            {
+              "count": 103,
+              "event_rate": 0.3786407766990291,
+              "lower": 0.3,
+              "mean_probability": 0.3474716639998955,
+              "upper": 0.4
+            },
+            {
+              "count": 67,
+              "event_rate": 0.5970149253731343,
+              "lower": 0.4,
+              "mean_probability": 0.4425988779375162,
+              "upper": 0.5
+            },
+            {
+              "count": 31,
+              "event_rate": 0.6774193548387096,
+              "lower": 0.5,
+              "mean_probability": 0.5490302588365761,
+              "upper": 0.6
+            },
+            {
+              "count": 5,
+              "event_rate": 0.6,
+              "lower": 0.6,
+              "mean_probability": 0.6226397205583007,
+              "upper": 0.7
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.7,
+              "mean_probability": null,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.008369038602818771,
+          "log_loss": 0.15733893255305256,
+          "missed_positive_windows": 264,
+          "n": 5186,
+          "precision": 0.6666666666666666,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.08333333333333333,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.27301092540724,
+          "upper": 0.3811728295457634,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.038870941855390036,
+          "upper": 0.04978529343455554,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.1338888888888889,
+          "upper": 0.24426738410596024,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.010392591123718101,
+          "upper": 0.02360405853875561,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 10.0,
+          "upper": 15.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.32841549001585546,
+      "brier": 0.04368021033764499,
+      "calibration_bins": [
+        {
+          "count": 13420,
+          "event_rate": 0.02570789865871833,
+          "lower": 0.0,
+          "mean_probability": 0.02823600368389247,
+          "upper": 0.1
+        },
+        {
+          "count": 1039,
+          "event_rate": 0.10779595765158806,
+          "lower": 0.1,
+          "mean_probability": 0.141695244124517,
+          "upper": 0.2
+        },
+        {
+          "count": 492,
+          "event_rate": 0.23780487804878048,
+          "lower": 0.2,
+          "mean_probability": 0.24827939460251766,
+          "upper": 0.3
+        },
+        {
+          "count": 335,
+          "event_rate": 0.34328358208955223,
+          "lower": 0.3,
+          "mean_probability": 0.3467291878592682,
+          "upper": 0.4
+        },
+        {
+          "count": 196,
+          "event_rate": 0.5816326530612245,
+          "lower": 0.4,
+          "mean_probability": 0.4469618287510724,
+          "upper": 0.5
+        },
+        {
+          "count": 92,
+          "event_rate": 0.6304347826086957,
+          "lower": 0.5,
+          "mean_probability": 0.5408310512791609,
+          "upper": 0.6
+        },
+        {
+          "count": 27,
+          "event_rate": 0.4444444444444444,
+          "lower": 0.6,
+          "mean_probability": 0.628184705824754,
+          "upper": 0.7
+        },
+        {
+          "count": 1,
+          "event_rate": 0.0,
+          "lower": 0.7,
+          "mean_probability": 0.7163170724336637,
+          "upper": 0.8
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.8,
+          "mean_probability": null,
+          "upper": 0.9
+        },
+        {
+          "count": 0,
+          "event_rate": null,
+          "lower": 0.9,
+          "mean_probability": null,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.007420368999955949,
+      "log_loss": 0.16869098119460982,
+      "missed_positive_windows": 803,
+      "n": 15602,
+      "precision": 0.5833333333333334,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.08018327605956473,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  },
+  "temporal_xgboost": {
+    "episodes": {
+      "alert_episodes": 81,
+      "cooldown_minutes": 30,
+      "detected_events": 45,
+      "eligible_patient_hours": 1300.1666666666667,
+      "event_sensitivity": 0.2795031055900621,
+      "false_alert_episodes": 36,
+      "false_alerts_per_eligible_patient_hour": 0.027688757851557493,
+      "forecastable_events": 161,
+      "median_detected_event_lead_minutes": 15.0,
+      "missed_events": 116,
+      "threshold": 0.5
+    },
+    "fold_summary": {
+      "average_precision": {
+        "mean": 0.3475171650750495,
+        "sample_sd": 0.06022500648727251
+      },
+      "brier": {
+        "mean": 0.04375179717970241,
+        "sample_sd": 0.002813023929443393
+      },
+      "log_loss": {
+        "mean": 0.1678454946477579,
+        "sample_sd": 0.012127048995559216
+      },
+      "precision": {
+        "mean": 0.5788069842700567,
+        "sample_sd": 0.08901295078183163
+      },
+      "recall": {
+        "mean": 0.14886486520416345,
+        "sample_sd": 0.01299036091624252
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "average_precision": 0.30894886320636883,
+          "brier": 0.04559115912729592,
+          "calibration_bins": [
+            {
+              "count": 4420,
+              "event_rate": 0.024886877828054297,
+              "lower": 0.0,
+              "mean_probability": 0.02665993647421531,
+              "upper": 0.1
+            },
+            {
+              "count": 413,
+              "event_rate": 0.14043583535108958,
+              "lower": 0.1,
+              "mean_probability": 0.1392757889722219,
+              "upper": 0.2
+            },
+            {
+              "count": 140,
+              "event_rate": 0.2357142857142857,
+              "lower": 0.2,
+              "mean_probability": 0.24242061791675432,
+              "upper": 0.3
+            },
+            {
+              "count": 95,
+              "event_rate": 0.25263157894736843,
+              "lower": 0.3,
+              "mean_probability": 0.34691443098218816,
+              "upper": 0.4
+            },
+            {
+              "count": 63,
+              "event_rate": 0.31746031746031744,
+              "lower": 0.4,
+              "mean_probability": 0.4510916968186696,
+              "upper": 0.5
+            },
+            {
+              "count": 39,
+              "event_rate": 0.41025641025641024,
+              "lower": 0.5,
+              "mean_probability": 0.5474539124048673,
+              "upper": 0.6
+            },
+            {
+              "count": 42,
+              "event_rate": 0.5238095238095238,
+              "lower": 0.6,
+              "mean_probability": 0.6483324751967475,
+              "upper": 0.7
+            },
+            {
+              "count": 11,
+              "event_rate": 0.5454545454545454,
+              "lower": 0.7,
+              "mean_probability": 0.7280254147269509,
+              "upper": 0.8
+            },
+            {
+              "count": 4,
+              "event_rate": 0.75,
+              "lower": 0.8,
+              "mean_probability": 0.8665548861026764,
+              "upper": 0.9
+            },
+            {
+              "count": 1,
+              "event_rate": 1.0,
+              "lower": 0.9,
+              "mean_probability": 0.9185585975646973,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.007606572259492999,
+          "log_loss": 0.17016033249515486,
+          "missed_positive_windows": 245,
+          "n": 5228,
+          "precision": 0.4948453608247423,
+          "prevalence": 0.056044376434583015,
+          "recall": 0.16382252559726962,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 405,
+        "validation_patients": 204
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "average_precision": 0.3166872862909891,
+          "brier": 0.04515066410209626,
+          "calibration_bins": [
+            {
+              "count": 4577,
+              "event_rate": 0.03102468866069478,
+              "lower": 0.0,
+              "mean_probability": 0.022397249719379664,
+              "upper": 0.1
+            },
+            {
+              "count": 302,
+              "event_rate": 0.12582781456953643,
+              "lower": 0.1,
+              "mean_probability": 0.13852079602464146,
+              "upper": 0.2
+            },
+            {
+              "count": 126,
+              "event_rate": 0.20634920634920634,
+              "lower": 0.2,
+              "mean_probability": 0.24666291569906568,
+              "upper": 0.3
+            },
+            {
+              "count": 67,
+              "event_rate": 0.373134328358209,
+              "lower": 0.3,
+              "mean_probability": 0.3441326493647561,
+              "upper": 0.4
+            },
+            {
+              "count": 44,
+              "event_rate": 0.45454545454545453,
+              "lower": 0.4,
+              "mean_probability": 0.446277298710563,
+              "upper": 0.5
+            },
+            {
+              "count": 41,
+              "event_rate": 0.5853658536585366,
+              "lower": 0.5,
+              "mean_probability": 0.5441383399614473,
+              "upper": 0.6
+            },
+            {
+              "count": 24,
+              "event_rate": 0.4166666666666667,
+              "lower": 0.6,
+              "mean_probability": 0.6542175089319547,
+              "upper": 0.7
+            },
+            {
+              "count": 7,
+              "event_rate": 1.0,
+              "lower": 0.7,
+              "mean_probability": 0.7327929650034223,
+              "upper": 0.8
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.8,
+              "mean_probability": null,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.011559272298023027,
+          "log_loss": 0.17864827896839802,
+          "missed_positive_windows": 251,
+          "n": 5188,
+          "precision": 0.5694444444444444,
+          "prevalence": 0.05628373168851195,
+          "recall": 0.1404109589041096,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 406,
+        "validation_patients": 203
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "average_precision": 0.41691534572779065,
+          "brier": 0.040513568309715045,
+          "calibration_bins": [
+            {
+              "count": 4561,
+              "event_rate": 0.022802017101512827,
+              "lower": 0.0,
+              "mean_probability": 0.02598021977627895,
+              "upper": 0.1
+            },
+            {
+              "count": 291,
+              "event_rate": 0.12714776632302405,
+              "lower": 0.1,
+              "mean_probability": 0.1407515187955804,
+              "upper": 0.2
+            },
+            {
+              "count": 132,
+              "event_rate": 0.30303030303030304,
+              "lower": 0.2,
+              "mean_probability": 0.24682355073816847,
+              "upper": 0.3
+            },
+            {
+              "count": 85,
+              "event_rate": 0.4588235294117647,
+              "lower": 0.3,
+              "mean_probability": 0.34530695396311145,
+              "upper": 0.4
+            },
+            {
+              "count": 56,
+              "event_rate": 0.48214285714285715,
+              "lower": 0.4,
+              "mean_probability": 0.4518605385507856,
+              "upper": 0.5
+            },
+            {
+              "count": 28,
+              "event_rate": 0.6428571428571429,
+              "lower": 0.5,
+              "mean_probability": 0.5494860453265054,
+              "upper": 0.6
+            },
+            {
+              "count": 20,
+              "event_rate": 0.6,
+              "lower": 0.6,
+              "mean_probability": 0.6327356934547425,
+              "upper": 0.7
+            },
+            {
+              "count": 9,
+              "event_rate": 0.7777777777777778,
+              "lower": 0.7,
+              "mean_probability": 0.7397921217812432,
+              "upper": 0.8
+            },
+            {
+              "count": 4,
+              "event_rate": 1.0,
+              "lower": 0.8,
+              "mean_probability": 0.8367138206958771,
+              "upper": 0.9
+            },
+            {
+              "count": 0,
+              "event_rate": null,
+              "lower": 0.9,
+              "mean_probability": null,
+              "upper": 1.0
+            }
+          ],
+          "ece_10_bins": 0.007998959631144135,
+          "log_loss": 0.1547278724797208,
+          "missed_positive_windows": 247,
+          "n": 5186,
+          "precision": 0.6721311475409836,
+          "prevalence": 0.05553413035094485,
+          "recall": 0.1423611111111111,
+          "score_kind": "probability",
+          "threshold": 0.5
+        },
+        "training_patients": 407,
+        "validation_patients": 202
+      }
+    ],
+    "patient_bootstrap": {
+      "confidence": 0.95,
+      "intervals": {
+        "average_precision": {
+          "lower": 0.2862868921268399,
+          "upper": 0.3875664031444491,
+          "valid_replicates": 100
+        },
+        "brier": {
+          "lower": 0.039031553403545485,
+          "upper": 0.04971169104289983,
+          "valid_replicates": 100
+        },
+        "event_sensitivity": {
+          "lower": 0.22257882882882882,
+          "upper": 0.3343448940269749,
+          "valid_replicates": 100
+        },
+        "false_alerts_per_eligible_patient_hour": {
+          "lower": 0.01895270441178583,
+          "upper": 0.036789651134710014,
+          "valid_replicates": 100
+        },
+        "median_detected_event_lead_minutes": {
+          "lower": 10.0,
+          "upper": 20.0,
+          "valid_replicates": 100
+        }
+      },
+      "method": "patient percentile bootstrap of development OOF predictions; no model refitting",
+      "replicates": 100
+    },
+    "pooled_oof": {
+      "average_precision": 0.33856193494369263,
+      "brier": 0.04375692799213952,
+      "calibration_bins": [
+        {
+          "count": 13558,
+          "event_rate": 0.02625756011211093,
+          "lower": 0.0,
+          "mean_probability": 0.02499224912090579,
+          "upper": 0.1
+        },
+        {
+          "count": 1006,
+          "event_rate": 0.13220675944333996,
+          "lower": 0.1,
+          "mean_probability": 0.1394760171118124,
+          "upper": 0.2
+        },
+        {
+          "count": 398,
+          "event_rate": 0.24874371859296482,
+          "lower": 0.2,
+          "mean_probability": 0.24522392609011587,
+          "upper": 0.3
+        },
+        {
+          "count": 247,
+          "event_rate": 0.3562753036437247,
+          "lower": 0.3,
+          "mean_probability": 0.3456066782899231,
+          "upper": 0.4
+        },
+        {
+          "count": 163,
+          "event_rate": 0.4110429447852761,
+          "lower": 0.4,
+          "mean_probability": 0.450056246636104,
+          "upper": 0.5
+        },
+        {
+          "count": 108,
+          "event_rate": 0.5370370370370371,
+          "lower": 0.5,
+          "mean_probability": 0.5467220721421419,
+          "upper": 0.6
+        },
+        {
+          "count": 86,
+          "event_rate": 0.5116279069767442,
+          "lower": 0.6,
+          "mean_probability": 0.6463476516479669,
+          "upper": 0.7
+        },
+        {
+          "count": 27,
+          "event_rate": 0.7407407407407407,
+          "lower": 0.7,
+          "mean_probability": 0.7331836819648743,
+          "upper": 0.8
+        },
+        {
+          "count": 8,
+          "event_rate": 0.875,
+          "lower": 0.8,
+          "mean_probability": 0.8516343533992767,
+          "upper": 0.9
+        },
+        {
+          "count": 1,
+          "event_rate": 1.0,
+          "lower": 0.9,
+          "mean_probability": 0.9185585975646973,
+          "upper": 1.0
+        }
+      ],
+      "ece_10_bins": 0.003074442040040787,
+      "log_loss": 0.1678531108994072,
+      "missed_positive_windows": 743,
+      "n": 15602,
+      "precision": 0.5652173913043478,
+      "prevalence": 0.05595436482502243,
+      "recall": 0.14891179839633448,
+      "score_kind": "probability",
+      "threshold": 0.5
+    }
+  }
+}

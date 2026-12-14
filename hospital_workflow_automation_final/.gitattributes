@@ -1,0 +1,9 @@
+* -text
+# The spline loader checks the exact bytes of its artifact and freeze records.
+outputs/model_training/forecast_spline_v6/* -text
+
+# Both forecast profiles validate pinned scoring sources on checkout.
+core/forecast_features.py text eol=lf
+core/forecast_pipeline.py text eol=lf
+core/urgency_reference.py text eol=lf
+core/ml_pipeline.py text eol=lf

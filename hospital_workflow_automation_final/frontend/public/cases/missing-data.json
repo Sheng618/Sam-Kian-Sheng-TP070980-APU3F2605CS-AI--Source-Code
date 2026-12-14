@@ -1,0 +1,947 @@
+{
+  "encounter": {
+    "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+    "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+    "status": "open",
+    "started_at": "2026-10-14T12:56:32.500844+00:00",
+    "display_name": "Synthetic Missing observations",
+    "patient_status": "active"
+  },
+  "encounter_evidence_scope": "current_saved_record",
+  "steps": [
+    {
+      "id": "workflow_events:c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "occurred_at": "2026-10-14T12:56:32.500743+00:00",
+      "title": "patient.registered",
+      "actor": "playback-staff",
+      "department": "registration",
+      "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 14,
+        "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "patient.registered",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.500743+00:00",
+        "received_at": "2026-10-14T12:56:32.500743+00:00",
+        "correlation_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+        "causation_id": null,
+        "payload": {
+          "display_name": "Synthetic Missing observations"
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "agent_actions:168db978-817a-40af-bc4a-c1f6a06e956b",
+      "occurred_at": "2026-10-14T12:56:32.509145+00:00",
+      "title": "registration_recorded",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "168db978-817a-40af-bc4a-c1f6a06e956b",
+        "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+        "agent": "coordinator",
+        "action": "registration_recorded",
+        "reason": "Synthetic patient accepted into the demonstration workflow",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.509145+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:c3cf6c35-14ee-44a9-8767-acd11b1272f3:completed",
+      "occurred_at": "2026-10-14T12:56:32.509213+00:00",
+      "title": "patient.registered processed",
+      "actor": "worker",
+      "department": "registration",
+      "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "event_type": "patient.registered",
+      "source_agent": "playback-staff",
+      "correlation_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 14,
+        "event_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "patient.registered",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.500743+00:00",
+        "received_at": "2026-10-14T12:56:32.500743+00:00",
+        "correlation_id": "c3cf6c35-14ee-44a9-8767-acd11b1272f3",
+        "causation_id": null,
+        "payload": {
+          "display_name": "Synthetic Missing observations"
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.509213+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "occurred_at": "2026-10-14T12:56:32.516888+00:00",
+      "title": "observations.submitted",
+      "actor": "playback-staff",
+      "department": "observations",
+      "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": null,
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 15,
+        "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "observations.submitted",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.516888+00:00",
+        "received_at": "2026-10-14T12:56:32.516888+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": null,
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 16,
+            "spo2_pct": null,
+            "systolic_bp_mmhg": 120,
+            "heart_rate_bpm": 80,
+            "temperature_c": 37.0,
+            "consciousness": "alert",
+            "supplemental_oxygen": false,
+            "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+            "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.515063+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "missing"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              }
+            }
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "workflow_events:2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "occurred_at": "2026-10-14T12:56:32.527612+00:00",
+      "title": "vitals.assessed",
+      "actor": "vitals_monitoring",
+      "department": "observations",
+      "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 16,
+        "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "vitals.assessed",
+        "source_agent": "vitals_monitoring",
+        "occurred_at": "2026-10-14T12:56:32.527612+00:00",
+        "received_at": "2026-10-14T12:56:32.527612+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 16,
+            "spo2_pct": null,
+            "systolic_bp_mmhg": 120,
+            "heart_rate_bpm": 80,
+            "temperature_c": 37.0,
+            "consciousness": "alert",
+            "supplemental_oxygen": false,
+            "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+            "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.527503+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "missing"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              }
+            }
+          },
+          "reference": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "reference_total": null,
+            "component_scores": {
+              "respiratory_rate_bpm": 0,
+              "systolic_bp_mmhg": 0,
+              "heart_rate_bpm": 0,
+              "temperature_c": 0,
+              "consciousness": 0,
+              "supplemental_oxygen": 0
+            },
+            "observed_score_subtotal": 0,
+            "score_completeness": "incomplete",
+            "observed_trigger": null,
+            "staff_review_required": true,
+            "missing_fields": [
+              "spo2_pct"
+            ],
+            "issues": [
+              {
+                "field": "spo2_pct",
+                "reason": "missing",
+                "status": "insufficient_data"
+              }
+            ],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "agent_actions:e7bf3d0b-9f96-4bb0-ae18-92840b4f5932",
+      "occurred_at": "2026-10-14T12:56:32.529446+00:00",
+      "title": "vitals_assessed",
+      "actor": "vitals_monitoring",
+      "department": "observations",
+      "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": null,
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "e7bf3d0b-9f96-4bb0-ae18-92840b4f5932",
+        "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "agent": "vitals_monitoring",
+        "action": "vitals_assessed",
+        "reason": "Validated synthetic readings at worker processing time",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.529446+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac:completed",
+      "occurred_at": "2026-10-14T12:56:32.529516+00:00",
+      "title": "observations.submitted processed",
+      "actor": "worker",
+      "department": "observations",
+      "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "event_type": "observations.submitted",
+      "source_agent": "playback-staff",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": null,
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 15,
+        "event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "observations.submitted",
+        "source_agent": "playback-staff",
+        "occurred_at": "2026-10-14T12:56:32.516888+00:00",
+        "received_at": "2026-10-14T12:56:32.516888+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": null,
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 16,
+            "spo2_pct": null,
+            "systolic_bp_mmhg": 120,
+            "heart_rate_bpm": 80,
+            "temperature_c": 37.0,
+            "consciousness": "alert",
+            "supplemental_oxygen": false,
+            "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+            "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.515063+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "missing"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              }
+            }
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.529516+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+      "occurred_at": "2026-10-14T12:56:32.536524+00:00",
+      "title": "risk.assessed",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "kind": "event",
+      "status": "submitted",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 17,
+        "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "risk.assessed",
+        "source_agent": "patient_risk",
+        "occurred_at": "2026-10-14T12:56:32.536524+00:00",
+        "received_at": "2026-10-14T12:56:32.536524+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "payload": {
+          "prediction_id": "0c801488-b1a8-5d33-9fab-f162839918a4",
+          "result": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "probabilities": null,
+            "model_version": null,
+            "advisory_only": true,
+            "reference_rule_explanation": {
+              "prediction_status": "insufficient_data",
+              "urgency_label": null,
+              "reference_total": null,
+              "component_scores": {
+                "respiratory_rate_bpm": 0,
+                "systolic_bp_mmhg": 0,
+                "heart_rate_bpm": 0,
+                "temperature_c": 0,
+                "consciousness": 0,
+                "supplemental_oxygen": 0
+              },
+              "observed_score_subtotal": 0,
+              "score_completeness": "incomplete",
+              "observed_trigger": null,
+              "staff_review_required": true,
+              "missing_fields": [
+                "spo2_pct"
+              ],
+              "issues": [
+                {
+                  "field": "spo2_pct",
+                  "reason": "missing",
+                  "status": "insufficient_data"
+                }
+              ],
+              "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+              "label_version": "news2_scale1_queue_v1"
+            },
+            "model_explanation": "not implemented",
+            "probability_calibration": "not calibrated",
+            "evaluated_at": "2026-10-14T12:56:32.536335+00:00"
+          }
+        },
+        "evidence_scope": "immutable_submission_fields"
+      }
+    },
+    {
+      "id": "risk_predictions:0c801488-b1a8-5d33-9fab-f162839918a4",
+      "occurred_at": "2026-10-14T12:56:32.538625+00:00",
+      "title": "Current urgency result",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "kind": "prediction",
+      "status": "unavailable",
+      "evidence": {
+        "source_table": "risk_predictions",
+        "prediction_id": "0c801488-b1a8-5d33-9fab-f162839918a4",
+        "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "urgency": null,
+        "status": "unavailable",
+        "probabilities": null,
+        "model_version": null,
+        "explanation": {
+          "prediction_status": "insufficient_data",
+          "urgency_label": null,
+          "probabilities": null,
+          "model_version": null,
+          "advisory_only": true,
+          "reference_rule_explanation": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "reference_total": null,
+            "component_scores": {
+              "respiratory_rate_bpm": 0,
+              "systolic_bp_mmhg": 0,
+              "heart_rate_bpm": 0,
+              "temperature_c": 0,
+              "consciousness": 0,
+              "supplemental_oxygen": 0
+            },
+            "observed_score_subtotal": 0,
+            "score_completeness": "incomplete",
+            "observed_trigger": null,
+            "staff_review_required": true,
+            "missing_fields": [
+              "spo2_pct"
+            ],
+            "issues": [
+              {
+                "field": "spo2_pct",
+                "reason": "missing",
+                "status": "insufficient_data"
+              }
+            ],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          },
+          "model_explanation": "not implemented",
+          "probability_calibration": "not calibrated",
+          "evaluated_at": "2026-10-14T12:56:32.536335+00:00"
+        },
+        "created_at": "2026-10-14T12:56:32.538625+00:00"
+      }
+    },
+    {
+      "id": "forecast_predictions:00692060-e7f6-507b-8380-58836d02f821",
+      "occurred_at": "2026-10-14T12:56:32.539052+00:00",
+      "title": "Future forecast result",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "kind": "prediction",
+      "status": "insufficient_data",
+      "evidence": {
+        "source_table": "forecast_predictions",
+        "forecast_prediction_id": "00692060-e7f6-507b-8380-58836d02f821",
+        "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "source_event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "prediction_status": "insufficient_data",
+        "probability": null,
+        "threshold": 0.5,
+        "horizon_minutes": 30,
+        "lookback_minutes": 30,
+        "prediction_as_of": "2026-10-14T12:56:32.516888+00:00",
+        "evaluated_at": "2026-10-14T12:56:32.536455+00:00",
+        "model_version": null,
+        "feature_version": "physiology_history_30m_v1",
+        "endpoint_version": "first_high_critical_within_30m_v1",
+        "evidence": {
+          "prediction_status": "insufficient_data",
+          "probability": null,
+          "threshold": 0.5,
+          "horizon_minutes": 30,
+          "lookback_minutes": 30,
+          "prediction_as_of": "2026-10-14T12:56:32.516888+00:00",
+          "evaluated_at": "2026-10-14T12:56:32.536455+00:00",
+          "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+          "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+          "source_event_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+          "source_event_ids": [],
+          "source_observation_ids": [],
+          "source_timestamps": [],
+          "features": null,
+          "model_version": null,
+          "feature_version": "physiology_history_30m_v1",
+          "endpoint_version": "first_high_critical_within_30m_v1",
+          "advisory_only": true,
+          "probability_calibration": "uncalibrated synthetic event probability",
+          "reason": "current_snapshot_not_ready",
+          "reference": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "reference_total": null,
+            "component_scores": {
+              "respiratory_rate_bpm": 0,
+              "systolic_bp_mmhg": 0,
+              "heart_rate_bpm": 0,
+              "temperature_c": 0,
+              "consciousness": 0,
+              "supplemental_oxygen": 0
+            },
+            "observed_score_subtotal": 0,
+            "score_completeness": "incomplete",
+            "observed_trigger": null,
+            "staff_review_required": true,
+            "missing_fields": [
+              "spo2_pct"
+            ],
+            "issues": [
+              {
+                "field": "spo2_pct",
+                "reason": "missing",
+                "status": "insufficient_data"
+              }
+            ],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "created_at": "2026-10-14T12:56:32.539052+00:00"
+      }
+    },
+    {
+      "id": "agent_actions:105a73d7-8e0b-4f6a-b7af-5f2cab2d301d",
+      "occurred_at": "2026-10-14T12:56:32.539269+00:00",
+      "title": "risk_assessed",
+      "actor": "patient_risk",
+      "department": "ml",
+      "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "105a73d7-8e0b-4f6a-b7af-5f2cab2d301d",
+        "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "agent": "patient_risk",
+        "action": "risk_assessed",
+        "reason": "Current advisory: insufficient_data; future forecast: insufficient_data",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.539269+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0:completed",
+      "occurred_at": "2026-10-14T12:56:32.539339+00:00",
+      "title": "vitals.assessed processed",
+      "actor": "worker",
+      "department": "observations",
+      "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "event_type": "vitals.assessed",
+      "source_agent": "vitals_monitoring",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 16,
+        "event_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "vitals.assessed",
+        "source_agent": "vitals_monitoring",
+        "occurred_at": "2026-10-14T12:56:32.527612+00:00",
+        "received_at": "2026-10-14T12:56:32.527612+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "payload": {
+          "snapshot": {
+            "respiratory_rate_bpm": 16,
+            "spo2_pct": null,
+            "systolic_bp_mmhg": 120,
+            "heart_rate_bpm": 80,
+            "temperature_c": 37.0,
+            "consciousness": "alert",
+            "supplemental_oxygen": false,
+            "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+            "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+            "synthetic": true,
+            "age_years": 45,
+            "pregnancy_status": "not_pregnant",
+            "spo2_scale": "scale_1",
+            "prediction_time": "2026-10-14T12:56:32.527503+00:00",
+            "observation_meta": {
+              "respiratory_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "spo2_pct": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "missing"
+              },
+              "systolic_bp_mmhg": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "heart_rate_bpm": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "temperature_c": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "consciousness": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              },
+              "supplemental_oxygen": {
+                "observed_at": "2026-10-14T12:56:32.515063+00:00",
+                "available_at": "2026-10-14T12:56:32.515063+00:00",
+                "status": "valid"
+              }
+            }
+          },
+          "reference": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "reference_total": null,
+            "component_scores": {
+              "respiratory_rate_bpm": 0,
+              "systolic_bp_mmhg": 0,
+              "heart_rate_bpm": 0,
+              "temperature_c": 0,
+              "consciousness": 0,
+              "supplemental_oxygen": 0
+            },
+            "observed_score_subtotal": 0,
+            "score_completeness": "incomplete",
+            "observed_trigger": null,
+            "staff_review_required": true,
+            "missing_fields": [
+              "spo2_pct"
+            ],
+            "issues": [
+              {
+                "field": "spo2_pct",
+                "reason": "missing",
+                "status": "insufficient_data"
+              }
+            ],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.539339+00:00"
+      }
+    },
+    {
+      "id": "alerts:2a1f903f-fdf9-5100-87fe-85270fee15d0",
+      "occurred_at": "2026-10-14T12:56:32.547805+00:00",
+      "title": "Coordinator staff review request",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "kind": "review_request",
+      "status": "awaiting_review",
+      "evidence": {
+        "source_table": "alerts",
+        "alert_id": "2a1f903f-fdf9-5100-87fe-85270fee15d0",
+        "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+        "alert_key": "2a1f903f-fdf9-5100-87fe-85270fee15d0",
+        "indicator": "Prediction unavailable: insufficient_data",
+        "urgency": null,
+        "required_action": "Review data quality or model availability and submit a fresh observation set.",
+        "created_at": "2026-10-14T12:56:32.547805+00:00",
+        "prediction_id": "0c801488-b1a8-5d33-9fab-f162839918a4",
+        "kind": "review",
+        "evidence": {
+          "prediction_status": "insufficient_data",
+          "urgency_label": null,
+          "probabilities": null,
+          "model_version": null,
+          "advisory_only": true,
+          "reference_rule_explanation": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "reference_total": null,
+            "component_scores": {
+              "respiratory_rate_bpm": 0,
+              "systolic_bp_mmhg": 0,
+              "heart_rate_bpm": 0,
+              "temperature_c": 0,
+              "consciousness": 0,
+              "supplemental_oxygen": 0
+            },
+            "observed_score_subtotal": 0,
+            "score_completeness": "incomplete",
+            "observed_trigger": null,
+            "staff_review_required": true,
+            "missing_fields": [
+              "spo2_pct"
+            ],
+            "issues": [
+              {
+                "field": "spo2_pct",
+                "reason": "missing",
+                "status": "insufficient_data"
+              }
+            ],
+            "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+            "label_version": "news2_scale1_queue_v1"
+          },
+          "model_explanation": "not implemented",
+          "probability_calibration": "not calibrated",
+          "evaluated_at": "2026-10-14T12:56:32.536335+00:00"
+        },
+        "signature": "ab295ac4c83bb459b2f14b7d8a3835b0997b9d4fc410d1391b80819fcfae335c",
+        "forecast_prediction_id": null,
+        "status": "open",
+        "evidence_scope": "creation_fields"
+      }
+    },
+    {
+      "id": "agent_actions:19459455-b309-4283-9303-686be706174c",
+      "occurred_at": "2026-10-14T12:56:32.547948+00:00",
+      "title": "advisory_routed",
+      "actor": "coordinator",
+      "department": "coordinator",
+      "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "kind": "agent_action",
+      "status": "completed",
+      "evidence": {
+        "source_table": "agent_actions",
+        "action_id": "19459455-b309-4283-9303-686be706174c",
+        "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+        "agent": "coordinator",
+        "action": "advisory_routed",
+        "reason": "Applied simulation alert policy; staff retain final control",
+        "outcome": "completed",
+        "created_at": "2026-10-14T12:56:32.547948+00:00"
+      }
+    },
+    {
+      "id": "workflow_events:cebafff8-9d8a-5a62-9d8b-a4e617eb387a:completed",
+      "occurred_at": "2026-10-14T12:56:32.548037+00:00",
+      "title": "risk.assessed processed",
+      "actor": "worker",
+      "department": "ml",
+      "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+      "event_type": "risk.assessed",
+      "source_agent": "patient_risk",
+      "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+      "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+      "kind": "completion",
+      "status": "completed",
+      "evidence": {
+        "source_table": "workflow_events",
+        "sequence": 17,
+        "event_id": "cebafff8-9d8a-5a62-9d8b-a4e617eb387a",
+        "patient_id": "SYN-PLAYBACK-MISSING-DATA",
+        "encounter_id": "ENC-PLAYBACK-MISSING-DATA",
+        "event_type": "risk.assessed",
+        "source_agent": "patient_risk",
+        "occurred_at": "2026-10-14T12:56:32.536524+00:00",
+        "received_at": "2026-10-14T12:56:32.536524+00:00",
+        "correlation_id": "b07bb42a-7cf7-4db8-8d84-0cd3aec6f2ac",
+        "causation_id": "2fae3a11-f28a-5fdc-ac4b-d80040aa0ab0",
+        "payload": {
+          "prediction_id": "0c801488-b1a8-5d33-9fab-f162839918a4",
+          "result": {
+            "prediction_status": "insufficient_data",
+            "urgency_label": null,
+            "probabilities": null,
+            "model_version": null,
+            "advisory_only": true,
+            "reference_rule_explanation": {
+              "prediction_status": "insufficient_data",
+              "urgency_label": null,
+              "reference_total": null,
+              "component_scores": {
+                "respiratory_rate_bpm": 0,
+                "systolic_bp_mmhg": 0,
+                "heart_rate_bpm": 0,
+                "temperature_c": 0,
+                "consciousness": 0,
+                "supplemental_oxygen": 0
+              },
+              "observed_score_subtotal": 0,
+              "score_completeness": "incomplete",
+              "observed_trigger": null,
+              "staff_review_required": true,
+              "missing_fields": [
+                "spo2_pct"
+              ],
+              "issues": [
+                {
+                  "field": "spo2_pct",
+                  "reason": "missing",
+                  "status": "insufficient_data"
+                }
+              ],
+              "label_method": "RCP_NEWS2_2017_scale_1_with_project_queue_mapping",
+              "label_version": "news2_scale1_queue_v1"
+            },
+            "model_explanation": "not implemented",
+            "probability_calibration": "not calibrated",
+            "evaluated_at": "2026-10-14T12:56:32.536335+00:00"
+          }
+        },
+        "evidence_scope": "recorded_completion_fields",
+        "completed_at": "2026-10-14T12:56:32.548037+00:00"
+      }
+    }
+  ],
+  "id": "missing-data",
+  "title": "Missing observations",
+  "description": "Missing oxygen saturation withholds urgency prediction and leaves a recorded staff-review request.",
+  "provenance": {
+    "synthetic_only": true,
+    "generated_at": "2026-10-14T12:56:32.564100+00:00",
+    "schema_version": 10,
+    "frozen": true,
+    "source": "Persisted Services and Worker records from a deleted temporary SQLite database",
+    "mock_transport": "Real loopback HTTP to local Flask simulation services",
+    "model_sources": [
+      {
+        "run_name": "pilot_v2_baseline_v1",
+        "selected_model": "random_forest",
+        "model_sha256": "ac95aabc4eb7c5b486337b33357cc6d2169b94fcc176f30c99e7bf3ac397620f",
+        "selection_record": "selected_model.json"
+      }
+    ],
+    "reserved_test_opened": false,
+    "clinical_validation": false,
+    "animation_measures_execution": false
+  },
+  "verification": {
+    "prediction_status": "insufficient_data",
+    "advisory_urgency": null,
+    "alert_kind": "review",
+    "same_id_replay_created_duplicates": false
+  }
+}

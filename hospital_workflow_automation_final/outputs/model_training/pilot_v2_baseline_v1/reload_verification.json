@@ -1,0 +1,32 @@
+{
+  "decision_tree": {
+    "relative_path": "models/decision_tree.joblib",
+    "reload_predictions_identical": true,
+    "sha256": "3df02d5dcf32f730377df61bea3216e90267e44a76b0eaf9e6072eb886d3199d",
+    "smoke_n": 16
+  },
+  "logistic_regression": {
+    "relative_path": "models/logistic_regression.joblib",
+    "reload_predictions_identical": true,
+    "sha256": "db16797b6772cd775936715e669358123950dbd37e96489fbce8e178d5b558a2",
+    "smoke_n": 16
+  },
+  "majority": {
+    "relative_path": "models/majority.joblib",
+    "reload_predictions_identical": true,
+    "sha256": "e74f1d4a813a891a42d68a68e769d45d5f4406c4a70a4de6789e75cd1748471d",
+    "smoke_n": 16
+  },
+  "random_forest": {
+    "relative_path": "models/random_forest.joblib",
+    "reload_predictions_identical": true,
+    "sha256": "ac95aabc4eb7c5b486337b33357cc6d2169b94fcc176f30c99e7bf3ac397620f",
+    "smoke_n": 16
+  },
+  "xgboost": {
+    "relative_path": "models/xgboost.joblib",
+    "reload_predictions_identical": true,
+    "sha256": "a759a9052647aae7d6c4b5b5149fe75c9df1c2e11f1eb7c5bbaed04b78157efb",
+    "smoke_n": 16
+  }
+}

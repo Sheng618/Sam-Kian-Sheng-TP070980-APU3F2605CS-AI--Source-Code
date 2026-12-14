@@ -1,0 +1,17 @@
+{
+  "audit_file_opened": false,
+  "class_counts": {
+    "critical": 1334,
+    "high": 517,
+    "low": 3441,
+    "medium": 1108
+  },
+  "dataset_manifest_sha256": "8394bce40fecaaac28fa008f8838d9df7bf4dcdefaf32dead4185ed773ff9c4e",
+  "dataset_version": "pilot_v2",
+  "label_version": "news2_scale1_queue_v1",
+  "reference_scorer_sha256": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4",
+  "reserved_test_expected_sha256": "8613cc2c962374286e3ce58801335ad31f61b184239fd84dfcb35ff15bd82d9b",
+  "reserved_test_opened": false,
+  "row_count": 6400,
+  "training_sha256": "9fcd176dbe64f93d5c56a73ef65e79d67c51ee7b80b187d8f69e42fe68630ba7"
+}

@@ -1,0 +1,73 @@
+{
+  "class_order": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "data_provenance": {
+    "audit_file_opened": false,
+    "class_counts": {
+      "critical": 1334,
+      "high": 517,
+      "low": 3441,
+      "medium": 1108
+    },
+    "dataset_manifest_sha256": "8394bce40fecaaac28fa008f8838d9df7bf4dcdefaf32dead4185ed773ff9c4e",
+    "dataset_version": "pilot_v2",
+    "label_version": "news2_scale1_queue_v1",
+    "reference_scorer_sha256": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4",
+    "reserved_test_expected_sha256": "8613cc2c962374286e3ce58801335ad31f61b184239fd84dfcb35ff15bd82d9b",
+    "reserved_test_opened": false,
+    "row_count": 6400,
+    "training_sha256": "9fcd176dbe64f93d5c56a73ef65e79d67c51ee7b80b187d8f69e42fe68630ba7"
+  },
+  "experiment_id": "pilot_v2_baseline_v1",
+  "features": [
+    "respiratory_rate_bpm",
+    "spo2_pct",
+    "systolic_bp_mmhg",
+    "heart_rate_bpm",
+    "temperature_c",
+    "consciousness",
+    "supplemental_oxygen"
+  ],
+  "files": {
+    "charts/confusion_matrices.png": "64015373956684c2034c1de571050a19ecdbcc03e957c64b6080fff317013942",
+    "charts/model_comparison.png": "62aebf9e266c3962a84600793dada0de3be5e476996a8e27c0063f3ce7af0574",
+    "charts/reliability.png": "c4278ab52129236a1f1899874ebdcc95fbc7369f1209314c368590a2d0fb1cf3",
+    "comparison.md": "44e4e8f76519894cb45a4ed91140e4711d1f5b78cefd169976e1a69f3ce6df2a",
+    "config_snapshot.json": "933f5d0c820c20b442f8a3c471467696be6a05d1915ef1531ffbf77ab1998158",
+    "data_provenance.json": "513f51ef88aba1197670a3240802cc9f143e872cc550d0ab9843ec48dfcd1f67",
+    "environment.json": "49b95507b7520da846a2602dde294382a0281f2c6fe45276865eaf12cb484390",
+    "fold_assignments.jsonl": "66e990401c0d8bce5aee9c32624c8d7a4c568cdf564b82695d90250fb94241ee",
+    "metrics.json": "2ecd92606d99c3982b1e48d0f2093b9bc5936a73232b01f88dfc5d89500cefa6",
+    "model_card.md": "e892005a7c97dc34e14e1f6fffffae44d753a52240300304bb0e50a31667ff47",
+    "models/decision_tree.joblib": "3df02d5dcf32f730377df61bea3216e90267e44a76b0eaf9e6072eb886d3199d",
+    "models/logistic_regression.joblib": "db16797b6772cd775936715e669358123950dbd37e96489fbce8e178d5b558a2",
+    "models/majority.joblib": "e74f1d4a813a891a42d68a68e769d45d5f4406c4a70a4de6789e75cd1748471d",
+    "models/random_forest.joblib": "ac95aabc4eb7c5b486337b33357cc6d2169b94fcc176f30c99e7bf3ac397620f",
+    "models/xgboost.joblib": "a759a9052647aae7d6c4b5b5149fe75c9df1c2e11f1eb7c5bbaed04b78157efb",
+    "oof/decision_tree.jsonl": "a58ddbd98019e3f7d6cf808c27e2f14250979b2d0007e5c7a38b976080a8a1d4",
+    "oof/logistic_regression.jsonl": "57269eab2226ceead6309952207d27209617aae4b1c287faa3ed421fc60d76a1",
+    "oof/majority.jsonl": "cfda84c8bb41b9293dad13bca764af5b4d8599db35cccd65f74e9edf99e9c542",
+    "oof/random_forest.jsonl": "5a329c4c082e2f002197154b7c5af50846d52ef31a40ce425aef5645ec757b48",
+    "oof/reference_rule.jsonl": "3aaa0ae0a9ae9c78c26247f71cafc8868956f9d772057d1ac2122a18144a0817",
+    "oof/xgboost.jsonl": "2aa043fb47ffd51ffa7231cb36fcf75c8d01cfe2381d7451a4f420a3c55a36c0",
+    "reload_verification.json": "5c914ea3f7d457208e376dc0ac6b8ba1dff479f022b09b829d85daeb1649f487",
+    "run_status.json": "e7ec581b5ae64a0209d5bdf231a40d096d9e8aad36e1e65cfb10d952b0ae1ac1",
+    "selected_model.json": "cded6818724cd59c0a20cd6d03c11093c26f862fe39c745ae47037dea6311d5d",
+    "smoke_features.jsonl": "3774c47069d1b551b49f4482f94927aa41b36af6ec53a617360a1470d98d679a"
+  },
+  "final_evaluation": false,
+  "runtime_integrated": false,
+  "selected_model": "random_forest",
+  "source_hashes": {
+    "core/ml_pipeline.py": "01608a8d9db49fb06eb33ed0d920e575d083d4460d3f8e62669b91d8631cc33f",
+    "core/ml_reporting.py": "fead7132e5a80525b7e2ed87692c94824cb85f3dfd253884c3670fdd9eb740a9",
+    "docs/training_protocol.md": "641de9447b226ba1aa4a6424bae41b565860bb30f4771a3d8103666ded30997b",
+    "scripts/predict_risk.py": "b0531f1b3a85a6389fe9e58d315034b6c10e13a0ad8a543a5313057f27a504f6",
+    "scripts/train_models.py": "2f410cd992190c61dd2199ffe8d3289b42afacdaf759f4ea7e504a38f29440a3"
+  },
+  "status": "completed"
+}

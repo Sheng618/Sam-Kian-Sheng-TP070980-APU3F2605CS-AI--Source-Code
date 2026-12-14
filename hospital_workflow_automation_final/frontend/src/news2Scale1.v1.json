@@ -1,0 +1,77 @@
+{
+  "version": "news2_scale1_queue_v1",
+  "fields": [
+    {
+      "key": "respiratory_rate_bpm", "label": "Respiratory rate", "unit": "breaths/min",
+      "minimum": 1, "maximum": 60, "digits": 0,
+      "bands": [
+        { "max": 8, "points": 3 },
+        { "min": 9, "max": 11, "points": 1 },
+        { "min": 12, "max": 20, "points": 0 },
+        { "min": 21, "max": 24, "points": 2 },
+        { "min": 25, "points": 3 }
+      ]
+    },
+    {
+      "key": "spo2_pct", "label": "Oxygen saturation (Scale 1)", "unit": "%",
+      "minimum": 50, "maximum": 100, "digits": 0,
+      "bands": [
+        { "max": 91, "points": 3 },
+        { "min": 92, "max": 93, "points": 2 },
+        { "min": 94, "max": 95, "points": 1 },
+        { "min": 96, "points": 0 }
+      ]
+    },
+    {
+      "key": "systolic_bp_mmhg", "label": "Systolic blood pressure", "unit": "mmHg",
+      "minimum": 40, "maximum": 300, "digits": 0,
+      "bands": [
+        { "max": 90, "points": 3 },
+        { "min": 91, "max": 100, "points": 2 },
+        { "min": 101, "max": 110, "points": 1 },
+        { "min": 111, "max": 219, "points": 0 },
+        { "min": 220, "points": 3 }
+      ]
+    },
+    {
+      "key": "heart_rate_bpm", "label": "Heart rate", "unit": "beats/min",
+      "minimum": 20, "maximum": 250, "digits": 0,
+      "bands": [
+        { "max": 40, "points": 3 },
+        { "min": 41, "max": 50, "points": 1 },
+        { "min": 51, "max": 90, "points": 0 },
+        { "min": 91, "max": 110, "points": 1 },
+        { "min": 111, "max": 130, "points": 2 },
+        { "min": 131, "points": 3 }
+      ]
+    },
+    {
+      "key": "temperature_c", "label": "Temperature", "unit": "°C",
+      "minimum": 30, "maximum": 43, "digits": 1,
+      "bands": [
+        { "max": 35, "points": 3 },
+        { "min": 35.1, "max": 36, "points": 1 },
+        { "min": 36.1, "max": 38, "points": 0 },
+        { "min": 38.1, "max": 39, "points": 1 },
+        { "min": 39.1, "points": 2 }
+      ]
+    },
+    {
+      "key": "consciousness", "label": "Consciousness", "unit": "",
+      "bands": [
+        { "value": "alert", "text": "Alert", "points": 0 },
+        { "value": "new_confusion", "text": "New confusion", "points": 3 },
+        { "value": "voice", "text": "Responds to voice", "points": 3 },
+        { "value": "pain", "text": "Responds to pain", "points": 3 },
+        { "value": "unresponsive", "text": "Unresponsive", "points": 3 }
+      ]
+    },
+    {
+      "key": "supplemental_oxygen", "label": "Supplemental oxygen", "unit": "",
+      "bands": [
+        { "value": false, "text": "Breathing room air", "points": 0 },
+        { "value": true, "text": "Receiving supplemental oxygen", "points": 2 }
+      ]
+    }
+  ]
+}

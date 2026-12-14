@@ -1,0 +1,96 @@
+.audit-panel { padding: 20px; }
+.audit-categories { margin: 0 0 16px; }
+.audit-categories button { border: 1px solid transparent; }
+.audit-categories button.active { border-color: #d8e8df; }
+.audit-search { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: end; margin-bottom: 12px; }
+.audit-primary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; align-items: end; }
+.audit-primary .field, .audit-search .field, .audit-tools .field { margin: 0; }
+.audit-choice { position: relative; min-width: 0; }
+.audit-choice summary {
+  display: flex; min-height: 40px; align-items: center; justify-content: space-between; gap: 6px;
+  background: white; border: 1px solid #d7e1dc; border-radius: 6px; padding: 7px 10px; cursor: pointer;
+  color: #526a6e; font-size: 12px; font-weight: 600; list-style: none;
+}
+.audit-choice summary span:last-child { color: #517169; font-weight: 400; }
+.audit-choice fieldset {
+  position: absolute; z-index: 4; top: calc(100% + 4px); left: 0; min-width: 100%; width: max-content;
+  max-width: min(280px, 75vw); max-height: 240px; overflow: auto; margin: 0; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px #19363a19; padding: 7px;
+}
+.audit-choice fieldset label { display: flex; align-items: center; gap: 7px; padding: 4px; min-height: 32px; cursor: pointer; }
+.audit-choice fieldset label:hover { background: #eef4ef; }
+.audit-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.audit-date-presets { gap: 14px; margin: 7px 0; }
+.audit-advanced { border-block: 1px solid var(--line); padding: 8px 0; }
+.audit-advanced > summary { display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 600; padding: 3px 0; }
+.audit-advanced-choices { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 10px 0; }
+.audit-filters { display: grid; gap: 9px; padding-top: 12px; }
+.audit-pill, .audit-chip {
+  border-radius: 18px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  padding: 5px 10px; font-size: 12px; min-height: 31px;
+}
+.audit-pill[aria-pressed=true], .audit-chip { background: #e6f0e9; border-color: #cddfd4; color: #266453; }
+.audit-pill:hover, .audit-chip:hover { border-color: #6c9b8b; }
+.audit-chip { display: inline-flex; align-items: center; gap: 5px; overflow-wrap: anywhere; text-align: left; }
+.audit-result-bar,.audit-pagination { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; align-items: end; }
+.audit-result-bar h2 { margin: 0; }
+.audit-result-bar .audit-tools { align-items: end; }
+.audit-result-bar .icon-button { width: 40px; height: 40px; }
+.audit-pagination { align-items: center; color: #526a6e; font-size: 12px; }
+.audit-pagination button:disabled, .audit-result-bar button:disabled { opacity: .45; cursor: default; }
+.audit-table th { white-space: normal; }
+.audit-table td { vertical-align: top; }
+.audit-table td:first-child { width: 135px; }
+.audit-table td:nth-child(5) { max-width: 135px; }
+.audit-table tr { cursor: pointer; }
+.audit-table small,.audit-linked small,.audit-history small { display: block; color: #5b7272; margin-top: 3px; }
+.audit-table td:nth-child(5) small { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.audit-inspect button { white-space: nowrap; }
+.audit-action { min-width: 140px; }
+.audit-flags { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.audit-attention { font-size: 10px; font-weight: 650; color: #77571e; background: #fbefd8; padding: 3px 8px; border-radius: 16px; }
+.audit-drawer {
+  position: fixed; inset: 0 0 0 auto; margin: 0; height: 100%; max-height: 100%; width: min(560px,100%);
+  max-width: 100%; border: 0; border-left: 1px solid var(--line); padding: 0; color: var(--ink);
+  background: var(--surface); box-shadow: -12px 0 48px #19363a26; overflow-y: auto; overflow-wrap: anywhere;
+}
+.audit-drawer::backdrop { background: #152d3585; }
+.audit-drawer header {
+  display: flex; justify-content: space-between; padding: 12px 20px; background: var(--surface);
+  position: sticky; top: 0; z-index: 1; border-bottom: 1px solid var(--line);
+}
+.audit-drawer header button:last-child { margin-left: auto; }
+.audit-drawer-content { padding: 18px 22px 28px; }
+.audit-drawer-content h2 { margin: 0 0 8px; }
+.audit-drawer-content section { border-top: 1px solid var(--line); margin-top: 16px; }
+.audit-drawer-content h3 { margin: 14px 0 6px; font-size: 14px; }
+.audit-fields { margin: 12px 0; }
+.audit-fields > div { display: grid; grid-template-columns: minmax(100px, 34%) 1fr; gap: 8px; margin: 0 0 6px; }
+.audit-fields dt { color: #536e68; font-size: 12px; }
+.audit-fields dd { margin: 0; font-size: 13px; }
+.audit-linked,.audit-history ul { padding-left: 0; list-style: none; }
+.audit-linked li,.audit-history li { border-bottom: 1px solid var(--line); padding: 6px 0; }
+.audit-history summary, .audit-recovery summary { cursor: pointer; color: #426660; font-weight: 600; }
+.audit-recovery[open] summary { margin-bottom: 14px; }
+.audit-error { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px; }
+.audit-panel :focus-visible,.audit-drawer :focus-visible,.audit-recovery :focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.audit-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 900px) {
+  .audit-primary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .audit-panel { padding: 13px; }
+  .audit-table table, .audit-table tbody, .audit-table tr, .audit-table td { display: block; }
+  .audit-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .audit-table tr { border: 1px solid var(--line); border-radius: 8px; padding: 8px; margin-bottom: 8px; }
+  .audit-table td, .audit-table td:nth-child(5), .audit-table td:first-child {
+    width: auto; min-width: 0; max-width: none; padding: 4px; border: 0;
+  }
+  .audit-table td[data-label]::before {
+    content: attr(data-label); color: #536e68; font-size: 11px; font-weight: 600; display: block;
+  }
+  .audit-table td:nth-child(5) small { white-space: normal; }
+  .audit-pagination { align-items: flex-start; }
+  .audit-choice:nth-child(even) fieldset { left: auto; right: 0; }
+}
+

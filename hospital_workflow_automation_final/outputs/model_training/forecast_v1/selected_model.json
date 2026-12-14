@@ -1,0 +1,13 @@
+{
+  "eligible_candidates": [
+    "temporal_logistic_regression",
+    "temporal_decision_tree",
+    "temporal_random_forest",
+    "temporal_xgboost"
+  ],
+  "model_sha256": "9f182b27bd2a952a855e3b82e82b946d829cdc9e94199001ae1cbd1bf27d220e",
+  "name": "temporal_logistic_regression",
+  "relative_path": "selected_model.joblib",
+  "reserved_test_used": false,
+  "selection_rule": "mean_fold_average_precision_then_brier_then_name"
+}

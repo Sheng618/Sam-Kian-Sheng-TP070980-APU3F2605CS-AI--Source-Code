@@ -1,0 +1,53 @@
+{
+  "respiratory_rate_bpm": 13,
+  "spo2_pct": 97,
+  "systolic_bp_mmhg": 117,
+  "heart_rate_bpm": 59,
+  "temperature_c": 37.9,
+  "consciousness": "pain",
+  "supplemental_oxygen": false,
+  "patient_id": "REV2-P000001",
+  "encounter_id": "REV2-E000001",
+  "synthetic": true,
+  "age_years": 25,
+  "pregnancy_status": "not_pregnant",
+  "spo2_scale": "scale_1",
+  "prediction_time": "2026-09-11T08:01:00+00:00",
+  "observation_meta": {
+    "consciousness": {
+      "available_at": "2026-09-11T07:58:00+00:00",
+      "observed_at": "2026-09-11T07:58:00+00:00",
+      "status": "valid"
+    },
+    "heart_rate_bpm": {
+      "available_at": "2026-09-11T07:55:00+00:00",
+      "observed_at": "2026-09-11T07:55:00+00:00",
+      "status": "valid"
+    },
+    "respiratory_rate_bpm": {
+      "available_at": "2026-09-11T07:52:00+00:00",
+      "observed_at": "2026-09-11T07:48:00+00:00",
+      "status": "valid"
+    },
+    "spo2_pct": {
+      "available_at": "2026-09-11T08:01:00+00:00",
+      "observed_at": "2026-09-11T08:01:00+00:00",
+      "status": "valid"
+    },
+    "supplemental_oxygen": {
+      "available_at": "2026-09-11T08:00:00+00:00",
+      "observed_at": "2026-09-11T08:00:00+00:00",
+      "status": "valid"
+    },
+    "systolic_bp_mmhg": {
+      "available_at": "2026-09-11T08:00:00+00:00",
+      "observed_at": "2026-09-11T07:58:00+00:00",
+      "status": "valid"
+    },
+    "temperature_c": {
+      "available_at": "2026-09-11T07:52:00+00:00",
+      "observed_at": "2026-09-11T07:49:00+00:00",
+      "status": "valid"
+    }
+  }
+}

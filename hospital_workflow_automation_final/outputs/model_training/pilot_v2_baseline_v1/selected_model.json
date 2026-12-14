@@ -1,0 +1,35 @@
+{
+  "eligible_candidates": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest",
+    "xgboost"
+  ],
+  "model_sha256": "ac95aabc4eb7c5b486337b33357cc6d2169b94fcc176f30c99e7bf3ac397620f",
+  "name": "random_forest",
+  "relative_path": "models/random_forest.joblib",
+  "reserved_test_used": false,
+  "selection_metrics": {
+    "accuracy": {
+      "mean": 0.9965624999999999,
+      "sample_sd": 0.001522936616376411
+    },
+    "critical_recall": {
+      "mean": 1.0,
+      "sample_sd": 0.0
+    },
+    "log_loss": {
+      "mean": 0.04345838261741489,
+      "sample_sd": 0.003377915282447069
+    },
+    "macro_f1": {
+      "mean": 0.9929501233589487,
+      "sample_sd": 0.003317299655646619
+    },
+    "weighted_f1": {
+      "mean": 0.9965548536757277,
+      "sample_sd": 0.0015422452431678622
+    }
+  },
+  "selection_rule": "mean_fold_macro_f1_then_critical_recall_then_log_loss_then_name"
+}
