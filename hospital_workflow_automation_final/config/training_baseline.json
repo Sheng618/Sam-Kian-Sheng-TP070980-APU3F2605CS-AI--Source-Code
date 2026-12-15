@@ -1,0 +1,14 @@
+{
+  "experiment_id": "pilot_v2_baseline_v1",
+  "dataset_version": "pilot_v2",
+  "label_version": "news2_scale1_queue_v1",
+  "random_state": 20260911,
+  "cv_folds": 5,
+  "selection": "mean_fold_macro_f1_then_critical_recall_then_log_loss_then_name",
+  "models": {
+    "logistic_regression": {"C": 1.0, "max_iter": 2000, "solver": "lbfgs"},
+    "decision_tree": {"max_depth": 8, "min_samples_leaf": 3},
+    "random_forest": {"n_estimators": 200, "max_depth": null, "min_samples_leaf": 2, "max_features": "sqrt", "n_jobs": 1},
+    "xgboost": {"n_estimators": 200, "max_depth": 4, "learning_rate": 0.05, "subsample": 1.0, "colsample_bytree": 1.0, "tree_method": "hist", "device": "cpu", "n_jobs": 1, "objective": "multi:softprob", "num_class": 4, "eval_metric": "mlogloss"}
+  }
+}

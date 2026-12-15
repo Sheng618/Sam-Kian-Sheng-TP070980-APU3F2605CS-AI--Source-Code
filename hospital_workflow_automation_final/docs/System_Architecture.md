@@ -40,4 +40,4 @@ Laboratory release, appointment confirmation, collection, insurance case decisio
 
 The worker loads saved artifacts under `outputs/model_training/`. The forecast loader checks model integrity, scoring source files and dependency versions. Spline V6 is the default. The legacy logistic regression profile supports manual-visit rollback. Simulation forecasts continue using Spline V6.
 
-**Model Evaluation** reads saved aggregate evidence. Training and research datasets remain outside this release. See the [model evaluation](../evaluation/Model_Evaluation.md) for the two forecasting comparisons and their limitations. These synthetic results do not establish clinical performance.
+**Model Evaluation** reads saved aggregate evidence. The [offline training guide](../training/README.md) describes the three included synthetic datasets. The application uses the supplied fitted models independently of those datasets. See the [model evaluation](../evaluation/Model_Evaluation.md) for the two forecasting comparisons and their limitations. These synthetic results do not establish clinical performance.

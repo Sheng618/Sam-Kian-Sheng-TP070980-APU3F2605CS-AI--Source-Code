@@ -6,6 +6,7 @@ __pycache__/
 *.sqlite*
 *.worker.lock
 /data/runtime/
+/training/runs/
 /frontend/node_modules/
 /frontend/dist/
 /frontend/*.tsbuildinfo

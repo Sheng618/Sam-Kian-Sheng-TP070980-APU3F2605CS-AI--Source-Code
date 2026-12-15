@@ -72,4 +72,4 @@ The department journey used seven accounts across six roles, a synchronous worke
 
 The earlier 93-case workbook was a separate test plan. Its cases remain unexecuted and do not contribute to the Chapter 5 total.
 
-Section 5.3.2 describes the user acceptance testing plan. Participant feedback remains outstanding. Automated run times measure software execution only. The evidence does not establish usability, staff acceptance, operational time savings or clinical effectiveness.
+Section 5.3.2 of the FYP report covers the separate user acceptance test with three participants. Automated run times measure software execution only. The evidence does not establish usability, staff acceptance, operational time savings or clinical effectiveness.

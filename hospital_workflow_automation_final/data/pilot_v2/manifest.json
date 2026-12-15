@@ -1,0 +1,32 @@
+{
+  "evaluation_status": "versioned development benchmark; test partition reserved for later evaluation; no model trained",
+  "features": [
+    "respiratory_rate_bpm",
+    "spo2_pct",
+    "systolic_bp_mmhg",
+    "heart_rate_bpm",
+    "temperature_c",
+    "consciousness",
+    "supplemental_oxygen"
+  ],
+  "files": {
+    "audit/ml_snapshots.jsonl": "7df43ae4ad1e8c76796e2d4e98aae4fe72fd5abe9022cc0a7efd3663020b7aaf",
+    "challenges/cases.jsonl": "d202b20f271fa4b168ef0b806ed1ed6faf12967ca397d9ca9d914d1ea465e9b5",
+    "config_snapshot.json": "19f5cbc76b4c334f0b06fba216e5e6c96490de384ece6850387163e6068f7317",
+    "processed/test.jsonl": "8613cc2c962374286e3ce58801335ad31f61b184239fd84dfcb35ff15bd82d9b",
+    "processed/train.jsonl": "9fcd176dbe64f93d5c56a73ef65e79d67c51ee7b80b187d8f69e42fe68630ba7",
+    "quality_report.json": "f53d229a49a429578992336ae0b89b309c053869cf6cef2b4db1f6cb25c87eeb",
+    "review/sample_cases.jsonl": "f487574730a17c5666075a3ce87fffe14c8136bb3b101e8d6caa4c40e7f84b9c"
+  },
+  "final_evaluation_ready": false,
+  "label_version": "news2_scale1_queue_v1",
+  "provenance": "fully synthetic; engineering profile mixture; no external patient rows",
+  "seed": 20260911,
+  "source_hashes": {
+    "core/urgency_reference.py": "7d7f7f709d50592c14b1d8a8c332c750991275fa431424a51aa712f8bde87bf4",
+    "docs/label_specification.md": "a9008189b645c68f91ad28d4b22733530042d82fcf95d01f0425a77d703335c4",
+    "scripts/generate_dataset_v2.py": "8bd6fbcbd9b2d90407fdec54aaa0ad6b14c09b96eba947884e36d2b1184f8eb5"
+  },
+  "target": "urgency_label",
+  "version": "pilot_v2"
+}
